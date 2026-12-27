@@ -1,0 +1,434 @@
+{
+ "aoi_name": "Liwa (eastern crescent: Wadhil / Mawsil), southern Abu Dhabi",
+ "aoi_bounds": {
+  "west": 54.08,
+  "south": 23.0,
+  "east": 54.18,
+  "north": 23.09
+ },
+ "baseline": {
+  "start_date": "2013-11-07",
+  "end_date": "2025-11-08",
+  "years": 12.0,
+  "note": "velocities from the Landsat 8/9 OLI network (12 November scenes, 66 pairs); the Landsat 7 scenes (2000-11-27, 2001-11-30) are used only as a long-baseline check"
+ },
+ "n_dunes": 17,
+ "counts_by_class": {
+  "stable": 0,
+  "slow": 7,
+  "active": 10,
+  "fast": 0
+ },
+ "n_threat": 0,
+ "speed_median_myr": 1.41,
+ "speed_p10_myr": 0.79,
+ "speed_p90_myr": 2.25,
+ "uncertainty_myr": 0.2,
+ "mean_wind_agreement_deg": 21.2,
+ "speed_note": "speeds are of the 3521 dune windows (480 m) with detected motion (93.1 % of 3782 valid); the other 261 move slower than their detection limit (median 0.49 m/yr) and are not in these statistics. Max detected 5.40 m/yr. uncertainty_myr = median calibrated 1-sigma per component.",
+ "detection_limit_myr": 0.49,
+ "wind_agreement_note": "mean |heading - RDD| over detected windows, RDD 145.3 deg (MERRA-2 2000-2024). The regime is close to unimodal (RDP/DP 0.594): the field-median heading 165.8 deg is 8.3 deg from the strongest sand-moving mode (toward 157.5 deg) and 20.5 deg from RDD; per-window median difference 20.4 deg. Year-to-year field speeds follow the MERRA-2 drift (r 0.432).",
+ "validation": {
+  "published": {
+   "reference": "Lorenz, Radebaugh, Barnes & Turtle, EGU2016-9369; Lorenz & Radebaugh 2015 (Planetary Dunes Workshop 8003); Pugh, Glennie & Williams 1993 (AAPG abstract)",
+   "their_value": "~0.1 m/yr for the 50-80 m Liwa megadunes (a field inference from overrun date palms, abstracts only); the smaller northern dunes 'migrate southward more rapidly than the draa' (no number)",
+   "our_value": "megadune bodies: not measured (the body-scale matcher failed its known-shift test, notebook 02 section 15b), and with the registration reference itself uncertain by about +-0.10 m/yr their motion is below what this method can resolve here; small dunes and bedforms: 1.41 m/yr median toward 166 deg (2013-2025), 1.33-1.50 m/yr depending on the registration reference",
+   "note": "Consistent with the published direction (south-south-east) and with small dunes moving much faster than the megadunes are reported to move, but not a test of the 0.1 m/yr: that rate is below what this method can resolve here, and the megadune bodies are not measured."
+  },
+  "second_dataset": {
+   "dataset": "NASA HLS L30/S30",
+   "period": "S30: 2016-11-15 to 2025-11-11; L30: 2013-11-07 to 2025-11-08",
+   "their_value": "HLS S30 (Sentinel-2, independent): field median 0.466 m/yr toward 171.5 deg; per-window correlation with Landsat r = 0.423 (E), 0.726 (N); its detection limit 0.631 m/yr, motion detected in 37.8 % of windows. HLS L30 (same Landsat instruments, not independent): 0.571 m/yr toward 169.7 deg, r = 0.444/0.724",
+   "our_value": "Landsat pan 15 m over the same years: field median 1.313 m/yr toward 164.0 deg (S30 years); 1.382 m/yr toward 166.1 deg (L30 years)",
+   "note": "HLS S30 (Sentinel-2, independent geolocation) and L30 (same Landsat instruments) are registered on the same two canopy-free references as Landsat, on their own 30 m grids (S30: mean of hard_outside_farms (68 windows) and bare_in_farms (1562 windows) on HLS's own 30 m grid; L30: mean of hard_outside_farms (58 windows) and bare_in_farms (1279 windows) on HLS's own 30 m grid). S30: field headings 7.5 deg apart, r 0.423 E / 0.726 N, 0.466 vs 1.313 m/yr. L30: headings 3.6 deg apart, 0.571 vs 1.382 m/yr. In all three sensors the farm canopy drifts against canopy-free ground by ~0.2-0.45 m/yr toward the north-north-west."
+  }
+ },
+ "data_handling": {
+  "scenes_rejected": 4,
+  "cloud_masking": "QA_PIXEL / Fmask",
+  "windows_rejected_pct": 0.63,
+  "display_only_frames": "11 Landsat 7 frames (2002-10-16, 2003-11-20, 2004-10-21, 2005-11-09, 2006-10-11, 2007-10-14, 2008-11-17, 2009-10-19, 2010-10-06, 2011-11-10, 2012-11-12; off-month: 2002-10-16, 2004-10-21, 2006-10-11, 2007-10-14, 2009-10-19, 2010-10-06) are shown on the timeline as images only, scan-line gaps left as no-data; they are not used in any number in this file (see frames/manifest.json observed_display_only).",
+  "notes": "4 November candidate scenes rejected in notebook 01 (cloud/shadow/haze/coverage; listed in pipeline/outputs/liwa/scene_rejections.csv); Landsat 7 used only before the 31 May 2003 SLC failure. Clouds/shadows: Landsat QA_PIXEL bits 0-4 (dilated 1 px), HLS Fmask bits 1-3. Of 10403 tracking windows, 3290 lie outside the box and 3307 are mostly non-dune (vegetation, WorldCover, OSM, hand-drawn change areas); of the 3806 dune windows 0.63 % had too few valid pairs. Window-pair observations rejected: 4.14 % (weak match below the false-match threshold, displacement beyond the reliable range, network outliers)."
+ },
+ "limits": [
+  "Detected dune windows move a median 1.41 m/yr (10-90 %: 0.79-2.25, max 5.40) toward 166 deg; 7 % of valid dune windows move below the detection limit (median 0.49 m/yr).",
+  "These speeds are relative to a registration reference that is itself uncertain. The farm canopy, the only stable ground used before, drifts toward the north-north-west (toward the anti-sun direction) and is not used. The speeds are measured against the mean of two canopy-free references (paved roads and buildings outside the farms; bare ground inside the farms), which differ by 1.50 vs 1.33 m/yr in the median dune speed. Half their difference (0.10 m/yr per component) is included in the uncertainty and the detection limit. On the farms alone the median would have been 1.74 m/yr.",
+  "Megadune bodies (up to ~110 m of relief) are not measured: the body-scale matcher failed its known-shift test, so no body speed is reported. The motion in the velocity grid, the dune polygons and the reach years is that of the small dunes and the bedforms riding over the megadunes, not of the megadunes themselves.",
+  "Reach years forecast the migration of dune forms (slip-face advance), not wind-blown sand crossing a road, which happens wherever a road borders loose sand, whatever the dunes do (see borders_free_sand in targets.geojson).",
+  "At the median speed (~1.4 m/yr) one 15 m pixel is about a decade of motion, so reach years for targets near the sand carry an edge uncertainty of +-7.5 m plus the outline uncertainty of the target.",
+  "Most targets are not reached by 2050; targets flagged 'sand at edge now' already have migrating sand within that edge uncertainty.",
+  "The projection is advection along the measured 2013-2025 motion, assuming those conditions continue; it does not model dune deformation, merging, splitting or growth.",
+  "Vegetation, windbreaks, sand fences, levelling, construction and climate change alter the outcome; many farm edges here are walled.",
+  "Motion is measured in 480 m windows: it is the motion of the small dunes (spacing ~85-115 m) and sand sheets inside, not of a single dune body.",
+  "Only 17 dunes (13-31 m high) are outlined from NASADEM (February 2000) at bedform scale; they are medium dunes, mostly in the northern field, not megadunes.",
+  "The second dataset confirms the direction but not the speed: HLS S30 and L30 (30 m red band, registered on the same canopy-free references) give 0.47 and 0.57 m/yr against 1.31-1.38 m/yr for Landsat pan over the same years. At the other two sites L30 agrees with pan within ~0.1 m/yr. Until this is understood, the pan speed magnitude here has no independent confirmation.",
+  "The published ~0.1 m/yr for the megadunes is a field inference far below what this method can resolve here: no numeric comparison is possible.",
+  "MERRA-2 wind is a ~0.5 x 0.625 deg reanalysis of hourly means; absolute drift potential is approximate.",
+  "Farm targets are vegetated plots (HLS NDVI, last year) plus OSM farmland; built-up targets are OSM buildings and residential areas; unmapped or abandoned plots are not targets.",
+  "Results are valid for this box (the eastern Liwa crescent, not Liwa town) and 2013-2025 only; nothing outside the box is assessed."
+ ],
+ "threat": {
+  "reach_definition": "Migrating dune sand (free sand inside a window whose dune-form migration is detected), carried along its measured heading at its measured speed, arrives at the edge of the target footprint (road: OSM centre line +- class half width incl. shoulders; farm: HLS vegetated outline; built-up: OSM outline).",
+  "excludes": [
+   "wind-blown sand crossing or settling on a target",
+   "sand already on the target",
+   "motion below the detection limit (no direction: never a hit)",
+   "dune deformation, merging, growth, levelling or stabilisation",
+   "anything outside the box"
+  ],
+  "speeds": "median = the measured speed of the window; fast = that speed plus 1.85 times the window's measured error; slow = that speed minus 1.85 times it. The measured error is the window's calibrated one-sigma error per direction (about two measurements in three fall within it); 1.85 is this site's published widening factor, so the range is the measured error widened by 1.85 (explained with this site's accuracy record). Whether motion is detected (speed above 2.45 times the measured error) uses the measured error.",
+  "widening": {
+   "factor": 1.85,
+   "wording": "the measured error widened by 1.85",
+   "rule": "The factor is how much wider the 80 % range of a past forecast had to be to hold 80 % of the time (an 80 % range is the range a forecast says should contain the real movement 8 times in 10). It was measured on a forecast made from 2013\u20132020 Landsat images, checked against Sentinel-2 images of 2026 (5.8 years after its last image), in two ways: taking the later images' own stated measurement noise at face value (1.48), and measuring that noise on ground that does not move (1.85). The larger of the two, rounded to two decimals, is used: 1.85.",
+   "rule_in_record": "item 8 of the Stage 2R list 'Fixed before any rebuilt result is seen': the larger of the two w80 values of the headline hindcast in the rebuilt record (k = 1, the fixed text, and k measured on the stable windows of the 60 m join), windows detected in the forecast, rounded to two decimals. If the headline is 'not tested' at a site, no factor is published there and the dated forecast of that site is not issued.",
+   "hindcast": "Landsat vs Sentinel-2, Y=2020",
+   "hindcast_description": "a forecast made from 2013\u20132020 Landsat images, checked against Sentinel-2 images of 2026",
+   "w80_k_fixed_text": 1.482,
+   "w80_k_measured": 1.846,
+   "applies_to": [
+    "the fast and slow cases: the speed plus and minus 1.85 times the measured error",
+    "the years in which sand reaches a target or a dune reaches one (earliest and latest), and, because the fast case now travels further by 2100, which targets are reached at all",
+    "the direction range: a target counts as possible within the direction uncertainty when sand carried along either edge of the measured direction range, or either edge of the widened one, reaches it; both sets of edges are tested, so widening never removes a target from this group",
+    "the fast-case projected images and how far they move the sand",
+    "the speed range of a dune whose motion is detected"
+   ],
+   "not_changed": [
+    "the measured speeds of dunes, motion arrows and the site",
+    "the measured error (one sigma: about two measurements in three fall within it) of dunes, motion arrows and the site, and each dune's measured speed range; the motion arrows carry the measured error, and their widened error is that value times 1.85",
+    "whether motion is detected, and the detection limit (motion is detected when the speed is above 2.45 times the measured error)",
+    "the dune classes",
+    "the median-case projected images",
+    "for a dune whose motion is below the detection limit, the speed range runs from 0 to its detection limit; it does not come from the error and is not widened, so no widened plus-or-minus applies to such a dune"
+   ],
+   "limit": "The factor 1.85 was measured on the 80 % range (the range a forecast says should contain the real movement 8 times in 10) of one past forecast: a forecast made from 2013\u20132020 Landsat images, checked against Sentinel-2 images of 2026, 5.8 years after its last image. Applying it to a one-sigma range (about two in three), to the 2013\u20132025 motion field shown here and to other time spans assumes that it carries over. In that check the forecast's own unwidened one-sigma range held 46\u201358 % of the time (taking the later images' own stated measurement noise at face value: 58 %; measuring that noise on ground that does not move: 46 %), against the 68 % it should hold; the factor comes from the noise measured on ground that does not move. The dated forecast (a forecast for 2027-11-15, issued on 2026-12-27 and to be scored against images taken after it) is the first test of it.",
+   "one_sigma_coverage": {
+    "held_pct_range": [
+     45.5,
+     58.2
+    ],
+    "noise_at_face_value": {
+     "held_pct": 58.2,
+     "label": "taking the later images' own stated measurement noise at face value"
+    },
+    "noise_measured_on_stable_ground": {
+     "held_pct": 45.5,
+     "label": "measuring that noise on ground that does not move",
+     "k": 0.56
+    },
+    "factor_from": "noise_measured_on_stable_ground",
+    "expected_pct": 68,
+    "hindcast": "Landsat vs Sentinel-2, Y=2020",
+    "hindcast_description": "a forecast made from 2013\u20132020 Landsat images, checked against Sentinel-2 images of 2026",
+    "horizon_years": 5.77,
+    "meaning": "how often the forecast's miss in each direction (east and north, for the windows whose motion it detected) lay within its measured one-sigma error, after allowing for the measurement noise of the later images; a one-sigma range should hold 68 % of the time",
+    "source": "the project's working accuracy record of this site (kept by the project, not served here): the one-sigma coverage of its headline check, counted both ways"
+   },
+   "counts_with_measured_sigma": {
+    "note": "the same counts with the measured error alone (factor 1), for comparison only; these are not the published ranges",
+    "n_threat": 0,
+    "n_reached_by_2050": 35,
+    "n_reached_by_2100": 45,
+    "n_sand_at_edge_now": 14,
+    "n_possible_within_direction_uncertainty": 8
+   },
+   "fields": {
+    "widened": [
+     "targets.geojson: hit_year_min, hit_year_max, hit_year_max_uncapped, threat_status, approach.fast_myr, approach.slow_myr, approach.uncertainty_widened_myr",
+     "dunes.geojson: threat, reach_year_min, reach_year_max, speed_lo_widened_myr, speed_hi_widened_myr, uncertainty_widened_myr",
+     "frames/manifest.json: projected_fast"
+    ],
+    "measured": [
+     "dunes.geojson: speed_med_myr, speed_lo_myr, speed_hi_myr, uncertainty_myr, detection_limit_myr, class",
+     "vectors.geojson: speed_myr, uncertainty_myr, detection_limit_myr",
+     "summary.json: uncertainty_myr, detection_limit_myr",
+     "targets.geojson: approach.speed_myr, approach.uncertainty_myr",
+     "frames/manifest.json: projected_median"
+    ]
+   },
+   "record": {
+    "source": "the project's working accuracy record of this site (kept by the project, not served here)",
+    "commit": "1256094",
+    "sha256": "439043cb9fd7011b701221410680053d685525bfd5b0a08b4c8a21dc8285c78f",
+    "sha256_is_of": "the project's working record file (kept by the project, not served here)"
+   }
+  },
+  "years": "hit_year_min = floor(t0 + gap_lo / fast); hit_year_max = ceil(t0 + gap_hi / slow); gap = distance from the source pixel centre to the footprint along the heading minus 7.5 m, +-(7.5 m + outline uncertainty: roads/buildings 5 m, farms 15 m); t0 = 2025-11-08; earliest over all sand reaching the target; null if the fast case does not arrive by 2100",
+  "targets_by_type": {
+   "road": {
+    "n": 533,
+    "reached_by_2050": 21,
+    "reached_by_2100": 31,
+    "sand_at_edge_now": 9,
+    "borders_free_sand": 223
+   },
+   "farm": {
+    "n": 89,
+    "reached_by_2050": 10,
+    "reached_by_2100": 11,
+    "sand_at_edge_now": 5,
+    "borders_free_sand": 27
+   },
+   "building": {
+    "n": 132,
+    "reached_by_2050": 4,
+    "reached_by_2100": 5,
+    "sand_at_edge_now": 0,
+    "borders_free_sand": 29
+   }
+  },
+  "n_targets": 754,
+  "n_reached_by_2050": 35,
+  "n_reached_by_2100": 47,
+  "n_sand_at_edge_now": 14,
+  "n_possible_within_direction_uncertainty": 16,
+  "earliest": [
+   {
+    "id": "F003",
+    "name": "Farm/plantation F003 (4.0 ha, vegetated 2024-2025)",
+    "type": "farm",
+    "status": "sand_at_edge_now",
+    "hit_year_min": 2025,
+    "hit_year_med": 2026,
+    "hit_year_max": 2046,
+    "hit_year_max_uncapped": 2046,
+    "gap_m": 7.5
+   },
+   {
+    "id": "F010",
+    "name": "Farm/plantation F010 (23.5 ha, vegetated 2024-2025)",
+    "type": "farm",
+    "status": "sand_at_edge_now",
+    "hit_year_min": 2025,
+    "hit_year_med": 2026,
+    "hit_year_max": 2044,
+    "hit_year_max_uncapped": 2044,
+    "gap_m": 7.9
+   },
+   {
+    "id": "F036",
+    "name": "Farm/plantation F036 (0.5 ha, vegetated 2024-2025)",
+    "type": "farm",
+    "status": "sand_at_edge_now",
+    "hit_year_min": 2025,
+    "hit_year_med": 2026,
+    "hit_year_max": 2049,
+    "hit_year_max_uncapped": 2049,
+    "gap_m": 0.0
+   },
+   {
+    "id": "R026-06",
+    "name": "Lane 2536, segment 6 of 6",
+    "type": "road",
+    "status": "sand_at_edge_now",
+    "hit_year_min": 2025,
+    "hit_year_med": 2029,
+    "hit_year_max": 2060,
+    "hit_year_max_uncapped": 2060,
+    "gap_m": 10.9
+   },
+   {
+    "id": "R066-06",
+    "name": "Lane 2597, segment 6 of 20",
+    "type": "road",
+    "status": "sand_at_edge_now",
+    "hit_year_min": 2025,
+    "hit_year_med": 2029,
+    "hit_year_max": 2039,
+    "hit_year_max_uncapped": 2039,
+    "gap_m": 7.3
+   },
+   {
+    "id": "R106-03",
+    "name": "Lane 3131, segment 3 of 4",
+    "type": "road",
+    "status": "sand_at_edge_now",
+    "hit_year_min": 2025,
+    "hit_year_med": 2029,
+    "hit_year_max": 2038,
+    "hit_year_max_uncapped": 2038,
+    "gap_m": 11.6
+   },
+   {
+    "id": "R119-02",
+    "name": "Unnamed unclassified road (OSM way 1011464667), segment 2 of 4",
+    "type": "road",
+    "status": "sand_at_edge_now",
+    "hit_year_min": 2025,
+    "hit_year_med": 2030,
+    "hit_year_max": 2049,
+    "hit_year_max_uncapped": 2049,
+    "gap_m": 5.4
+   },
+   {
+    "id": "R123-01",
+    "name": "Unnamed unclassified road (OSM way 1011633940), segment 1 of 2",
+    "type": "road",
+    "status": "sand_at_edge_now",
+    "hit_year_min": 2025,
+    "hit_year_med": 2030,
+    "hit_year_max": 2040,
+    "hit_year_max_uncapped": 2040,
+    "gap_m": 9.4
+   },
+   {
+    "id": "F008",
+    "name": "Farm/plantation F008 (3.9 ha, vegetated 2024-2025)",
+    "type": "farm",
+    "status": "sand_at_edge_now",
+    "hit_year_min": 2025,
+    "hit_year_med": 2030,
+    "hit_year_max": 2053,
+    "hit_year_max_uncapped": 2053,
+    "gap_m": 7.8
+   },
+   {
+    "id": "R118-03",
+    "name": "Unnamed unclassified road (OSM way 1011464666), segment 3 of 4",
+    "type": "road",
+    "status": "sand_at_edge_now",
+    "hit_year_min": 2025,
+    "hit_year_med": 2031,
+    "hit_year_max": 2063,
+    "hit_year_max_uncapped": 2063,
+    "gap_m": 12.3
+   }
+  ]
+ },
+ "frames": {
+  "n_observed": 14,
+  "projected_years": [
+   2030,
+   2035,
+   2040,
+   2045,
+   2050
+  ],
+  "median_case_2050_displacement": {
+   "share_of_box_moving_pct": 58.3,
+   "median_m": 34.24,
+   "p90_m": 47.6,
+   "max_m": 84.7,
+   "median_px": 2.28,
+   "p90_px": 3.17,
+   "max_px": 5.65,
+   "share_of_box_moved_ge_1px_pct": 53.95
+  },
+  "fast_case_2050_displacement": {
+   "share_of_box_moving_pct": 58.4,
+   "median_m": 43.58,
+   "p90_m": 57.9,
+   "max_m": 112.71,
+   "median_px": 2.91,
+   "p90_px": 3.86,
+   "max_px": 7.51,
+   "share_of_box_moved_ge_1px_pct": 54.44
+  },
+  "fast_case_widening_factor": 1.85,
+  "fast_case_2050_displacement_unwidened": {
+   "share_of_box_moving_pct": 58.3,
+   "median_m": 39.28,
+   "p90_m": 53.19,
+   "max_m": 99.4,
+   "median_px": 2.62,
+   "p90_px": 3.55,
+   "max_px": 6.63,
+   "share_of_box_moved_ge_1px_pct": 54.24
+  },
+  "n_display_only": 11,
+  "display_only_years": [
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012
+  ],
+  "display_only_off_month_years": [
+   2002,
+   2004,
+   2006,
+   2007,
+   2009,
+   2010
+  ]
+ },
+ "generated_by": "pipeline/03_threats_and_frames.ipynb (from notebook 02's pipeline/outputs/liwa/02_qc_summary.json and 02_velocity_field.csv)",
+ "confirmation": {
+  "rule": "speed agrees if a check's field-median speed is within 15% of Landsat's over the same windows and years; heading agrees if the field-median headings differ by <= 20 deg (Landsat 7: per-window east and north correlations both >= 0.8). confirmed = the independent Sentinel-2 check (HLS S30) agrees; partly_confirmed = only the partly independent Landsat 7 long baseline agrees; not_confirmed = neither. HLS L30 uses the same Landsat 8/9 instruments and is shown for context only.",
+  "speed": {
+   "status": "not_confirmed",
+   "short": "Landsat 7 2000-2025 differs (-19 %); Sentinel-2 gives 0.35\u00d7"
+  },
+  "heading": {
+   "status": "confirmed",
+   "short": "Sentinel-2 within 8\u00b0"
+  },
+  "checks": [
+   {
+    "id": "hls_s30",
+    "name": "HLS S30 (Sentinel-2 MSI, 30 m red)",
+    "independence": "independent: another satellite, sensor and geolocation",
+    "period": "2016-11-15 to 2025-11-11",
+    "speed_check_myr": 0.466,
+    "speed_landsat_myr": 1.313,
+    "speed_ratio": 0.355,
+    "heading_check_deg": 171.5,
+    "heading_landsat_deg": 164.0,
+    "heading_diff_deg": 7.5,
+    "corr_E": 0.423,
+    "corr_N": 0.726,
+    "detection_limit_myr": 0.631,
+    "pct_windows_detected": 37.8,
+    "speed_agrees": false,
+    "heading_agrees": true
+   },
+   {
+    "id": "landsat7",
+    "name": "Landsat 7 ETM+ long baseline (2000/2001 to 2025)",
+    "independence": "partly independent: another instrument and 12-13 more years, but the same Landsat processing, registration reference and end scenes",
+    "period": "2000-11 to 2025-11 vs 2013-11 to 2025-11, same windows",
+    "speed_check_myr": 1.082,
+    "speed_landsat_myr": 1.342,
+    "speed_ratio": 0.806,
+    "heading_check_deg": null,
+    "heading_landsat_deg": null,
+    "heading_diff_deg": null,
+    "corr_E": 0.626,
+    "corr_N": 0.775,
+    "median_diff_E_N_myr": [
+     0.002,
+     0.265
+    ],
+    "n_windows": 2804,
+    "speed_agrees": false,
+    "heading_agrees": false
+   },
+   {
+    "id": "hls_l30",
+    "name": "HLS L30 (Landsat 8/9 OLI, 30 m red)",
+    "independence": "not independent: the same Landsat 8/9 instruments",
+    "period": "2013-11-07 to 2025-11-08",
+    "speed_check_myr": 0.571,
+    "speed_landsat_myr": 1.382,
+    "speed_ratio": 0.413,
+    "heading_check_deg": 169.7,
+    "heading_landsat_deg": 166.1,
+    "heading_diff_deg": 3.6,
+    "corr_E": 0.444,
+    "corr_N": 0.724,
+    "detection_limit_myr": 0.532,
+    "pct_windows_detected": 56.2,
+    "speed_agrees": false,
+    "heading_agrees": true,
+    "context_only": true
+   }
+  ],
+  "generated_from": "notebook 02 QC summary: hls_second_dataset, landsat7_long_baseline"
+ }
+}

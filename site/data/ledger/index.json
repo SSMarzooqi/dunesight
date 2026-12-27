@@ -1,0 +1,139 @@
+{
+ "note": "The dated forecast: issued once per site and never edited. Each file here is a byte copy of the issued file. Its SHA-256 lets anyone who keeps a copy of the file, or of this digest, check later that the file has not changed; the digest is published by this site, so it does not by itself prove when the forecast was issued.",
+ "terms": {
+  "windows": "the dune windows the forecast covers",
+  "detected_windows": "the windows whose motion is detected (faster than their detection limit)",
+  "movement_median_detected_m": "the median forecast movement (east and north combined) over the windows with detected motion",
+  "range80_median_m": "the median half-width of the 80 % range on each of east and north (the range that should contain the real movement 8 times in 10), widened by the site's published widening factor",
+  "widening_factor_used": "the site's published widening factor, by which the forecast's ranges are widened"
+ },
+ "target_date": "2027-11-15",
+ "what": "For each dune window, the forecast movement east and north in metres from the last image of the published Landsat motion field to the target date, and its 80 % range widened by the site's published widening factor.",
+ "protocol": {
+  "fixed_on": "2026-12-27",
+  "scoring_code_commit": "171da7d",
+  "schedule": "Once a year, after the November images of the year are in, starting in 2027. Every year gets an entry, scored or 'not tested' with its reason; entries are added and never replaced.",
+  "first_entry": {
+   "year": 2027,
+   "status": "not tested",
+   "reason": "by then each later measurement has only three images, and fewer than four is 'not tested'"
+  },
+  "first_score": {
+   "when": "November 2028",
+   "what": "against Landsat, and against Sentinel-2 November images only (one season), about three years after the forecast's last image"
+  },
+  "first_combined_sentinel2_score": {
+   "year": 2029,
+   "what": "against Sentinel-2 November and May images combined"
+  },
+  "where": {
+   "document": "docs/PLAN.md",
+   "section": "Stage 2R status: How the dated forecast will be scored",
+   "file": "ledger/scoring_protocol.md"
+  }
+ },
+ "sites": [
+  {
+   "site": "seih_al_hama",
+   "name": "Seih Al Hama, SW of Al Ain",
+   "header": {
+    "site": "seih_al_hama",
+    "source": "landsat",
+    "commit": "631949e",
+    "issued": "2026-12-27T09:37:12Z",
+    "last_image_date": "2025-11-08",
+    "target_date": "2027-11-15",
+    "years": 2.019178082191729,
+    "q80": 1.2816,
+    "widening_factor_published": 1.51,
+    "widening_factor_used": 1.51,
+    "n_windows": 2391
+   },
+   "windows": 2391,
+   "detected_windows": 1394,
+   "movement_median_detected_m": 1.3454274379909559,
+   "range80_median_m": {
+    "all": {
+     "east": 0.7252404877676526,
+     "north": 0.7252404877676526
+    },
+    "detected": {
+     "east": 0.6931986127692973,
+     "north": 0.6931986127692973
+    }
+   },
+   "size_bytes": 657221,
+   "sha256": "cace494aede286bf1913e34fd7f2518820740c68567c6257b9b1a58b774d7b94",
+   "path": "ledger/seih_al_hama/ledger_2027-11-15.json",
+   "scores": []
+  },
+  {
+   "site": "sweihan",
+   "name": "Sweihan dune field, NW of Al Ain",
+   "header": {
+    "site": "sweihan",
+    "source": "landsat",
+    "commit": "631949e",
+    "issued": "2026-12-27T09:37:13Z",
+    "last_image_date": "2025-11-08",
+    "target_date": "2027-11-15",
+    "years": 2.019178082191729,
+    "q80": 1.2816,
+    "widening_factor_published": 1.25,
+    "widening_factor_used": 1.25,
+    "n_windows": 2045
+   },
+   "windows": 2045,
+   "detected_windows": 1762,
+   "movement_median_detected_m": 2.3304479999751315,
+   "range80_median_m": {
+    "all": {
+     "east": 0.48262071452053557,
+     "north": 0.48262071452053557
+    },
+    "detected": {
+     "east": 0.47566605945204266,
+     "north": 0.47566605945204266
+    }
+   },
+   "size_bytes": 561760,
+   "sha256": "c8b483e4cc6b90cb0af11063a8909433f8aef044fd0f76dbf747f4a39a56e386",
+   "path": "ledger/sweihan/ledger_2027-11-15.json",
+   "scores": []
+  },
+  {
+   "site": "liwa",
+   "name": "Liwa (eastern crescent: Wadhil / Mawsil), southern Abu Dhabi",
+   "header": {
+    "site": "liwa",
+    "source": "landsat",
+    "commit": "631949e",
+    "issued": "2026-12-27T09:37:13Z",
+    "last_image_date": "2025-11-08",
+    "target_date": "2027-11-15",
+    "years": 2.019178082191729,
+    "q80": 1.2816,
+    "widening_factor_published": 1.85,
+    "widening_factor_used": 1.85,
+    "n_windows": 3782
+   },
+   "windows": 3782,
+   "detected_windows": 3521,
+   "movement_median_detected_m": 2.84832810262369,
+   "range80_median_m": {
+    "all": {
+     "east": 0.9531694417314823,
+     "north": 0.9531694417314823
+    },
+    "detected": {
+     "east": 0.9498182684054551,
+     "north": 0.9498182684054551
+    }
+   },
+   "size_bytes": 1037081,
+   "sha256": "10b4eecbc7866006565b013fb2d536de9a7596ca1c996f660094886040d7809a",
+   "path": "ledger/liwa/ledger_2027-11-15.json",
+   "scores": []
+  }
+ ]
+}

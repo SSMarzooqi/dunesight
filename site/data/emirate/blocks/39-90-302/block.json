@@ -1,0 +1,110 @@
+{
+ "id": "39-90-302",
+ "version": 1,
+ "cap": "2026-12-05",
+ "tier": "estimated",
+ "tier_label": "Estimated, not measured",
+ "accuracy": "When measured blocks were left out and estimated from others, the estimate was typically off by 0.26 m per year (0.55 for 80 % of them; 76 blocks). The range also allows for change over five years.",
+ "flags": [],
+ "basis": "estimated by the 'neighbours' method (C1) from 76 measured blocks; not a measurement; range allows for the estimate's error and for change over five years",
+ "bbox": {
+  "west": 53.495982,
+  "south": 22.918364,
+  "east": 53.579257,
+  "north": 22.995481
+ },
+ "corners": [
+  [
+   53.495982,
+   22.919672
+  ],
+  [
+   53.577819,
+   22.918364
+  ],
+  [
+   53.579257,
+   22.994168
+  ],
+  [
+   53.497375,
+   22.995481
+  ]
+ ],
+ "lead": "Estimate: the typical dune here is estimated to move about 2.0 m a year (1.3 to 2.7) toward the south (from neighbouring measured blocks); 24 dunes are outlined from the 2000 elevation model (24 of 65 candidate outlines passed the image check); of the block's 0 targets (road segments, farms and built areas), 0 are reached by the sand by 2050 and 0 by 2100 if the estimated motion goes on.",
+ "counts": {
+  "dunes": 24,
+  "dunes_moving": 0,
+  "windows": 0,
+  "targets": 0,
+  "threatened_targets": 0,
+  "detected_windows": 0,
+  "lone_detections_left_out": 0,
+  "reached_with_caution": 0
+ },
+ "horizon_year": 2100,
+ "image_check": {
+  "status": "run",
+  "scene": "LE07_L1TP_161044_20001204_20200917_02_T1",
+  "scene_date": "2000-12-04",
+  "candidates": 65,
+  "kept": 24,
+  "threshold": 0.4255,
+  "sun_elevation": 39.2,
+  "cloud_pct": 0.0,
+  "cloud_fallback": false
+ },
+ "labels": [
+  "The dunes are real outlines from the 2000 elevation model (NASADEM, February 2000); their motion and the years a target is reached are an estimate from neighbouring measured blocks, not a measurement.",
+  "The method of this view was fixed on 2026-12-30 and 2026-12-31, after results had been seen, not before.",
+  "The outlines are drawn where the 2000 elevation model has them, not moved: dunes have moved since, but the motion of this block is an estimate, so no shift is drawn and no distance moved is given.",
+  "The years a target is reached come from carrying the estimated motion forward and have not been tested for blocks (the sites' accuracy record tests them at the three sites only).",
+  "Every dune of the block carries the block's estimate (the speed, range and bearing of the whole-map forecast); no dune has a measured speed. The reach uses a one-sigma error of the estimate: the larger of its two 80 % half-widths (east and north) divided by 1.2816 (no widening factor).",
+  "The image check kept 24 of 65 candidate outlines (Landsat 7 scene of 2000-12-04, sun at 39.2 degrees, 0.0 % of the block under cloud). At the three sites 11 to 20 % passed. A candidate that fails is not drawn; failing is not proof that no dune is there, and the share kept differs between blocks with the sun and the cloud of the scene.",
+  "The roads and built areas marked as reached are reached by the outlined dunes only; sand outside an outline is not counted in this block.",
+  "When measured blocks were left out and estimated from others, the estimate was typically off by 0.26 m per year (0.55 for 80 % of them; 76 blocks). The range also allows for change over five years."
+ ],
+ "not_made": [
+  "The scene of the image check was not screened for haze, and nobody looked at it, as the sites' scenes were: a block has no set of its own scenes to compare its sharpness with.",
+  "No measurement: no Sentinel-2 image or table of this block exists or was read; no arrows are drawn and no dune has a speed of its own.",
+  "Outlines outside Abu Dhabi emirate are not made; targets and sand are clipped to the emirate.",
+  "The desert ground is the block list's land cover alone (WorldCover v200, class 60, at the list's ~70 m cell): vegetation and OpenStreetMap made ground are not removed from it (target footprints are).",
+  "Farms and plantations by satellite greenness are not made (needs HLS); only farmland mapped in OpenStreetMap is a farm target.",
+  "Frames (observed and projected images), grades, the accuracy record, the wind summary and the list of sources of a site are not made for blocks.",
+  "The 2000 positions are not given as a layer of their own.",
+  "Wind agreement, per-dune confidence, detection limits and classes measured on the block are not made.",
+  "Widened ranges are not made (no widening factor for blocks).",
+  "Targets outside the block's core are not made: sand that would leave the core is not followed into the next block.",
+  "No height model: a dune with no window of its own has no speed."
+ ],
+ "vectors_thinned": false,
+ "vectors_written": 0,
+ "last_image": null,
+ "estimate": {
+  "vE_myr": 0.328841,
+  "vN_myr": -2.007603,
+  "speed_myr": 2.034356,
+  "speed_lo_myr": 1.328122,
+  "speed_hi_myr": 2.740591,
+  "bearing_deg": 170.697683,
+  "sigma_myr": 0.551056,
+  "slow_case_arrives": true,
+  "t0": 2026.926027
+ },
+ "dem_noise_m": 0.75,
+ "dem_noise_from": "flat ground of the block from the list's GLO-30 and land cover (15637 px of 30 m)",
+ "h_min_m": 2.26,
+ "outline_simplify_m": 15.0,
+ "class_cuts_myr": [
+  1.35,
+  2.4
+ ],
+ "class_cuts_from": "medians of the class_cuts_myr of the 76 step-1 blocks",
+ "desert_ground_from": "the block list's WorldCover v200 overview (class 60), no vegetation or OSM layer",
+ "free_sand_from": "the 30 m elevation-grid pixels inside the written outlines (G21)",
+ "free_sand_grid_m": 30.0,
+ "free_sand_px_30m": 2230,
+ "source_px_30m": 0,
+ "osm_timestamp": "2026-12-30T18:59:50Z",
+ "osm_query": "[out:json][timeout:180];( way[\"highway\"](22.75463472779114,53.080555766164196,23.384430995530952,54.00200394214884); nwr[\"building\"](22.75463472779114,53.080555766164196,23.384430995530952,54.00200394214884); nwr[\"landuse\"](22.75463472779114,53.080555766164196,23.384430995530952,54.00200394214884); ); out tags geom;"
+}

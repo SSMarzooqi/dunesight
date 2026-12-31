@@ -33,7 +33,7 @@
    23.370374
   ]
  ],
- "lead": "The typical dune here moves about 1.3 m a year (0.6 to 1.9) toward the south; 108 dunes are outlined (108 of 135 candidate outlines passed the image check), 97 of them with detected motion; of the block's 391 targets (road segments, farms and built areas), 34 are reached by the sand by 2050 and 41 by 2100 if the measured motion goes on; 9 more reached targets lie in or beside a built-up area and are left out of these counts.",
+ "lead": "Sand here moves about 1.3 m a year (0.6 to 1.9) toward the south; of the block's 391 targets (road segments, farms and built areas), 34 are reached by the sand by 2050 and 41 by 2100 if the measured motion goes on; 9 more reached targets lie in or beside a built-up area and are left out of these counts.",
  "counts": {
   "dunes": 108,
   "dunes_moving": 97,
@@ -41,6 +41,7 @@
   "targets": 391,
   "threatened_targets": 40,
   "detected_windows": 2551,
+  "estimate_arrows": 0,
   "lone_detections_left_out": 29,
   "reached_with_caution": 6
  },
@@ -67,6 +68,7 @@
   "In tests against later images, the stated range held on average for 81 % of the dune windows checked (26 blocks)."
  ],
  "not_made": [
+  "The dune shapes are approximate (cut from a 2000 elevation model at 30 m and kept only where a satellite image of 2000 agrees); they are shown on request, not by default.",
   "The scene of the image check was not screened for haze, and nobody looked at it, as the sites' scenes were: a block has no set of its own scenes to compare its sharpness with.",
   "Outlines outside Abu Dhabi emirate are not made; targets and sand are clipped to the emirate.",
   "Farms and plantations by satellite greenness are not made (needs HLS); only farmland mapped in OpenStreetMap is a farm target.",

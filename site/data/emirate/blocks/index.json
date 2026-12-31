@@ -17,70 +17,70 @@
   "39-66-317": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 56,
    "targets": 122,
    "threatened_targets": 0
   },
   "39-66-318": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 108,
    "targets": 1,
    "threatened_targets": 0
   },
   "39-66-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 89,
    "targets": 3,
    "threatened_targets": 0
   },
   "39-66-320": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 82,
    "targets": 195,
    "threatened_targets": 0
   },
   "39-67-316": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 134,
    "targets": 23,
    "threatened_targets": 0
   },
   "39-67-317": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 310,
    "targets": 430,
    "threatened_targets": 0
   },
   "39-67-318": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 290,
    "targets": 75,
    "threatened_targets": 0
   },
   "39-67-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 90,
    "targets": 65,
    "threatened_targets": 0
   },
   "39-67-320": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 39,
    "targets": 5,
    "threatened_targets": 1
   },
   "39-68-315": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 198,
    "targets": 26,
    "threatened_targets": 0
   },
@@ -94,56 +94,56 @@
   "39-68-317": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 292,
    "targets": 400,
    "threatened_targets": 0
   },
   "39-68-318": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 258,
    "targets": 120,
    "threatened_targets": 0
   },
   "39-68-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 147,
    "targets": 93,
    "threatened_targets": 0
   },
   "39-69-313": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 42,
    "targets": 11,
    "threatened_targets": 0
   },
   "39-69-314": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 257,
    "targets": 20,
    "threatened_targets": 0
   },
   "39-69-315": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 286,
    "targets": 184,
    "threatened_targets": 0
   },
   "39-70-312": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 92,
    "targets": 24,
    "threatened_targets": 0
   },
   "39-70-313": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 298,
    "targets": 14,
    "threatened_targets": 0
   },
@@ -157,392 +157,392 @@
   "39-70-315": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 264,
    "targets": 96,
    "threatened_targets": 0
   },
   "39-71-311": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 163,
    "targets": 21,
    "threatened_targets": 0
   },
   "39-71-312": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 5,
    "threatened_targets": 0
   },
   "39-71-313": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-71-314": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-71-315": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 269,
    "targets": 98,
    "threatened_targets": 0
   },
   "39-72-310": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 232,
    "targets": 20,
    "threatened_targets": 0
   },
   "39-72-311": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-72-312": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-72-313": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-72-314": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "39-72-315": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 178,
    "targets": 144,
    "threatened_targets": 0
   },
   "39-73-308": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 69,
    "targets": 29,
    "threatened_targets": 0
   },
   "39-73-309": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 282,
    "targets": 14,
    "threatened_targets": 0
   },
   "39-73-310": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-73-311": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-73-312": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-73-313": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-73-314": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-73-315": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 163,
    "targets": 149,
    "threatened_targets": 0
   },
   "39-74-307": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 130,
    "targets": 22,
    "threatened_targets": 0
   },
   "39-74-308": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 313,
    "targets": 7,
    "threatened_targets": 0
   },
   "39-74-309": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-74-310": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-74-311": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-74-312": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 8,
    "threatened_targets": 0
   },
   "39-74-313": {
    "tier": "estimated",
    "dunes": 21,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-74-314": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-74-315": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 200,
    "targets": 888,
    "threatened_targets": 0
   },
   "39-75-306": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 199,
    "targets": 23,
    "threatened_targets": 0
   },
   "39-75-307": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "39-75-308": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-75-309": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-75-310": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-75-311": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 4,
    "threatened_targets": 0
   },
   "39-75-312": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 24,
    "threatened_targets": 2
   },
   "39-75-313": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-75-314": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-75-315": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 308,
    "targets": 69,
    "threatened_targets": 0
   },
   "39-75-316": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 46,
    "targets": 34,
    "threatened_targets": 0
   },
   "39-75-322": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 105,
    "targets": 743,
    "threatened_targets": 0
   },
   "39-76-304": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 43,
    "targets": 12,
    "threatened_targets": 0
   },
   "39-76-305": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 258,
    "targets": 21,
    "threatened_targets": 0
   },
   "39-76-306": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 0
   },
   "39-76-307": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 0
   },
   "39-76-308": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 0
   },
   "39-76-309": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 0
   },
   "39-76-310": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 0
   },
   "39-76-311": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 0
   },
   "39-76-312": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 98,
    "threatened_targets": 0
   },
   "39-76-313": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 34,
    "threatened_targets": 0
   },
   "39-76-314": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 10,
    "threatened_targets": 0
   },
   "39-76-315": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 24,
    "threatened_targets": 8
   },
   "39-76-316": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 218,
    "targets": 250,
    "threatened_targets": 1
   },
   "39-77-303": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 92,
    "targets": 23,
    "threatened_targets": 3
   },
   "39-77-304": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 298,
    "targets": 10,
    "threatened_targets": 0
   },
@@ -556,329 +556,329 @@
   "39-77-306": {
    "tier": "estimated",
    "dunes": 15,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-77-307": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-77-308": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-77-309": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-77-310": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-77-311": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 39,
    "threatened_targets": 0
   },
   "39-77-312": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 74,
    "threatened_targets": 2
   },
   "39-77-313": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 25,
    "threatened_targets": 0
   },
   "39-77-314": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 0
   },
   "39-77-315": {
    "tier": "estimated",
    "dunes": 22,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 20,
    "threatened_targets": 1
   },
   "39-77-316": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 317,
    "targets": 210,
    "threatened_targets": 0
   },
   "39-77-317": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 119,
    "targets": 159,
    "threatened_targets": 0
   },
   "39-78-302": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 153,
    "targets": 32,
    "threatened_targets": 0
   },
   "39-78-303": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 4,
    "threatened_targets": 0
   },
   "39-78-304": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-78-305": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-78-306": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-78-307": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-78-308": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-78-309": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-78-310": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-78-311": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 4,
    "threatened_targets": 0
   },
   "39-78-313": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 247,
    "threatened_targets": 0
   },
   "39-78-314": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 38,
    "threatened_targets": 1
   },
   "39-78-315": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 3
   },
   "39-78-316": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 318,
    "targets": 49,
    "threatened_targets": 1
   },
   "39-78-317": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 279,
    "targets": 86,
    "threatened_targets": 0
   },
   "39-78-318": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 103,
    "targets": 452,
    "threatened_targets": 2
   },
   "39-78-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 45,
    "targets": 168,
    "threatened_targets": 0
   },
   "39-78-320": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 166,
    "targets": 180,
    "threatened_targets": 6
   },
   "39-79-302": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 313,
    "targets": 22,
    "threatened_targets": 1
   },
   "39-79-303": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-79-304": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-79-305": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-79-306": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-79-307": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-79-308": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-79-309": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-79-310": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-79-311": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 36,
    "threatened_targets": 10
   },
   "39-79-313": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 102,
    "threatened_targets": 1
   },
   "39-79-314": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 65,
    "threatened_targets": 0
   },
   "39-79-315": {
    "tier": "estimated",
    "dunes": 22,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 22,
    "threatened_targets": 1
   },
   "39-79-316": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 311,
    "targets": 331,
    "threatened_targets": 16
   },
   "39-79-317": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 227,
    "targets": 4678,
    "threatened_targets": 1
   },
   "39-79-318": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 79,
    "targets": 222,
    "threatened_targets": 0
   },
   "39-79-320": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 99,
    "targets": 75,
    "threatened_targets": 0
   },
@@ -892,252 +892,252 @@
   "39-80-303": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-80-304": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-80-305": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-80-306": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-80-307": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-80-308": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-80-309": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-80-310": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-80-311": {
    "tier": "estimated",
    "dunes": 15,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 9,
    "threatened_targets": 0
   },
   "39-80-312": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 56,
    "threatened_targets": 2
   },
   "39-80-313": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 91,
    "threatened_targets": 2
   },
   "39-80-315": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 58,
    "threatened_targets": 0
   },
   "39-80-316": {
    "tier": "estimated",
    "dunes": 21,
-   "vectors": 0,
+   "vectors": 312,
    "targets": 663,
    "threatened_targets": 17
   },
   "39-80-317": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 229,
    "targets": 2216,
    "threatened_targets": 0
   },
   "39-81-301": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 67,
    "targets": 21,
    "threatened_targets": 0
   },
   "39-81-302": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-81-303": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-81-304": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-81-305": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-81-306": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-81-307": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-81-308": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-81-309": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-81-310": {
    "tier": "estimated",
    "dunes": 15,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-81-311": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "39-81-312": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 44,
    "threatened_targets": 0
   },
   "39-81-313": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 315,
    "targets": 416,
    "threatened_targets": 1
   },
   "39-81-315": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 315,
    "targets": 317,
    "threatened_targets": 2
   },
   "39-81-316": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 321,
    "targets": 93,
    "threatened_targets": 2
   },
   "39-81-317": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 289,
    "targets": 289,
    "threatened_targets": 7
   },
   "39-82-301": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 103,
    "targets": 35,
    "threatened_targets": 2
   },
   "39-82-302": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 5,
    "threatened_targets": 0
   },
   "39-82-303": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-82-304": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-82-305": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-82-306": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
@@ -1172,84 +1172,84 @@
   "39-82-311": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 319,
    "targets": 109,
    "threatened_targets": 0
   },
   "39-82-313": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 26,
    "threatened_targets": 0
   },
   "39-82-314": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 10,
    "threatened_targets": 3
   },
   "39-82-315": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 28,
    "threatened_targets": 0
   },
   "39-82-316": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 321,
    "targets": 8,
    "threatened_targets": 0
   },
   "39-82-317": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 285,
    "targets": 175,
    "threatened_targets": 0
   },
   "39-83-301": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 137,
    "targets": 31,
    "threatened_targets": 3
   },
   "39-83-302": {
    "tier": "estimated",
    "dunes": 22,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 5,
    "threatened_targets": 0
   },
   "39-83-303": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-83-304": {
    "tier": "estimated",
    "dunes": 29,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 9,
    "threatened_targets": 2
   },
   "39-83-305": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 4,
    "threatened_targets": 0
   },
   "39-83-306": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
@@ -1284,84 +1284,84 @@
   "39-83-311": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 84,
    "threatened_targets": 0
   },
   "39-83-313": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 2,
    "threatened_targets": 0
   },
   "39-83-314": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 12,
    "threatened_targets": 0
   },
   "39-83-315": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 37,
    "threatened_targets": 0
   },
   "39-83-316": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 310,
    "targets": 76,
    "threatened_targets": 0
   },
   "39-83-317": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 295,
    "targets": 130,
    "threatened_targets": 0
   },
   "39-84-301": {
    "tier": "estimated",
    "dunes": 28,
-   "vectors": 0,
+   "vectors": 172,
    "targets": 22,
    "threatened_targets": 5
   },
   "39-84-302": {
    "tier": "estimated",
    "dunes": 35,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 21,
    "threatened_targets": 2
   },
   "39-84-303": {
    "tier": "estimated",
    "dunes": 37,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-84-304": {
    "tier": "estimated",
    "dunes": 51,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 9,
    "threatened_targets": 5
   },
   "39-84-305": {
    "tier": "estimated",
    "dunes": 59,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 36,
    "threatened_targets": 2
   },
   "39-84-306": {
    "tier": "estimated",
    "dunes": 32,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 26,
    "threatened_targets": 0
   },
@@ -1396,70 +1396,70 @@
   "39-84-311": {
    "tier": "estimated",
    "dunes": 22,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-84-312": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 50,
    "threatened_targets": 2
   },
   "39-84-313": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 2,
    "threatened_targets": 0
   },
   "39-84-314": {
    "tier": "estimated",
    "dunes": 26,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 3,
    "threatened_targets": 0
   },
   "39-84-315": {
    "tier": "estimated",
    "dunes": 28,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 10,
    "threatened_targets": 0
   },
   "39-84-316": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 316,
    "targets": 32,
    "threatened_targets": 0
   },
   "39-85-301": {
    "tier": "estimated",
    "dunes": 31,
-   "vectors": 0,
+   "vectors": 207,
    "targets": 21,
    "threatened_targets": 7
   },
   "39-85-304": {
    "tier": "estimated",
    "dunes": 64,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-85-305": {
    "tier": "estimated",
    "dunes": 50,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-85-306": {
    "tier": "estimated",
    "dunes": 45,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 49,
    "threatened_targets": 3
   },
@@ -1494,385 +1494,385 @@
   "39-85-311": {
    "tier": "estimated",
    "dunes": 59,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 6,
    "threatened_targets": 0
   },
   "39-85-312": {
    "tier": "estimated",
    "dunes": 24,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 67,
    "threatened_targets": 2
   },
   "39-85-313": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 23,
    "threatened_targets": 0
   },
   "39-85-314": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 0
   },
   "39-85-316": {
    "tier": "estimated",
    "dunes": 15,
-   "vectors": 0,
+   "vectors": 314,
    "targets": 79,
    "threatened_targets": 0
   },
   "39-85-318": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 50,
    "targets": 103,
    "threatened_targets": 0
   },
   "39-86-301": {
    "tier": "estimated",
    "dunes": 147,
-   "vectors": 0,
+   "vectors": 241,
    "targets": 27,
    "threatened_targets": 5
   },
   "39-86-304": {
    "tier": "estimated",
    "dunes": 59,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-86-305": {
    "tier": "estimated",
    "dunes": 66,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 48,
    "threatened_targets": 6
   },
   "39-86-306": {
    "tier": "estimated",
    "dunes": 78,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 6,
    "threatened_targets": 0
   },
   "39-86-307": {
    "tier": "estimated",
    "dunes": 40,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-86-308": {
    "tier": "estimated",
    "dunes": 57,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 1
   },
   "39-86-309": {
    "tier": "estimated",
    "dunes": 68,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 39,
    "threatened_targets": 0
   },
   "39-86-310": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 53,
    "threatened_targets": 4
   },
   "39-86-311": {
    "tier": "estimated",
    "dunes": 27,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 29,
    "threatened_targets": 3
   },
   "39-86-312": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 50,
    "threatened_targets": 8
   },
   "39-86-314": {
    "tier": "estimated",
    "dunes": 55,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "39-86-316": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 96,
    "threatened_targets": 2
   },
   "39-86-317": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 217,
    "targets": 11,
    "threatened_targets": 2
   },
   "39-86-319": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 39,
    "targets": 21,
    "threatened_targets": 0
   },
   "39-86-320": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 45,
    "targets": 58,
    "threatened_targets": 0
   },
   "39-87-301": {
    "tier": "estimated",
    "dunes": 88,
-   "vectors": 0,
+   "vectors": 275,
    "targets": 20,
    "threatened_targets": 0
   },
   "39-87-302": {
    "tier": "estimated",
    "dunes": 189,
-   "vectors": 0,
+   "vectors": 321,
    "targets": 26,
    "threatened_targets": 0
   },
   "39-87-303": {
    "tier": "estimated",
    "dunes": 82,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-87-306": {
    "tier": "estimated",
    "dunes": 67,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 22,
    "threatened_targets": 8
   },
   "39-87-307": {
    "tier": "estimated",
    "dunes": 63,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 25,
    "threatened_targets": 4
   },
   "39-87-308": {
    "tier": "estimated",
    "dunes": 73,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 63,
    "threatened_targets": 20
   },
   "39-87-309": {
    "tier": "estimated",
    "dunes": 59,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 114,
    "threatened_targets": 19
   },
   "39-87-310": {
    "tier": "estimated",
    "dunes": 27,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 232,
    "threatened_targets": 22
   },
   "39-87-311": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 63,
    "threatened_targets": 2
   },
   "39-87-312": {
    "tier": "estimated",
    "dunes": 28,
-   "vectors": 0,
+   "vectors": 321,
    "targets": 65,
    "threatened_targets": 4
   },
   "39-87-314": {
    "tier": "estimated",
    "dunes": 65,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 34,
    "threatened_targets": 0
   },
   "39-87-315": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 48,
    "threatened_targets": 0
   },
   "39-87-316": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 321,
    "targets": 62,
    "threatened_targets": 1
   },
   "39-87-317": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 192,
    "targets": 248,
    "threatened_targets": 3
   },
   "39-87-320": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 67,
    "targets": 48,
    "threatened_targets": 0
   },
   "39-88-301": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 308,
    "targets": 86,
    "threatened_targets": 0
   },
   "39-88-302": {
    "tier": "estimated",
    "dunes": 81,
-   "vectors": 0,
+   "vectors": 310,
    "targets": 153,
    "threatened_targets": 0
   },
   "39-88-303": {
    "tier": "estimated",
    "dunes": 68,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 48,
    "threatened_targets": 7
   },
   "39-88-306": {
    "tier": "estimated",
    "dunes": 82,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 6
   },
   "39-88-307": {
    "tier": "estimated",
    "dunes": 90,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "39-88-308": {
    "tier": "estimated",
    "dunes": 67,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 46,
    "threatened_targets": 21
   },
   "39-88-309": {
    "tier": "estimated",
    "dunes": 80,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 58,
    "threatened_targets": 18
   },
   "39-88-310": {
    "tier": "estimated",
    "dunes": 27,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 93,
    "threatened_targets": 2
   },
   "39-88-311": {
    "tier": "estimated",
    "dunes": 21,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 43,
    "threatened_targets": 2
   },
   "39-88-312": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 43,
    "threatened_targets": 2
   },
   "39-88-313": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "39-88-314": {
    "tier": "estimated",
    "dunes": 79,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 3,
    "threatened_targets": 1
   },
   "39-88-315": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "39-88-316": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 75,
    "threatened_targets": 0
   },
   "39-88-317": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 213,
    "targets": 311,
    "threatened_targets": 0
   },
   "39-89-301": {
    "tier": "estimated",
    "dunes": 26,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 24,
    "threatened_targets": 1
   },
   "39-89-302": {
    "tier": "estimated",
    "dunes": 32,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 36,
    "threatened_targets": 0
   },
   "39-89-303": {
    "tier": "estimated",
    "dunes": 61,
-   "vectors": 0,
+   "vectors": 308,
    "targets": 251,
    "threatened_targets": 1
   },
   "39-89-304": {
    "tier": "estimated",
    "dunes": 69,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
@@ -1886,112 +1886,112 @@
   "39-89-306": {
    "tier": "estimated",
    "dunes": 83,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-89-307": {
    "tier": "estimated",
    "dunes": 95,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-89-308": {
    "tier": "estimated",
    "dunes": 93,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-89-309": {
    "tier": "estimated",
    "dunes": 79,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 10,
    "threatened_targets": 0
   },
   "39-89-310": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 22,
    "threatened_targets": 0
   },
   "39-89-311": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 78,
    "threatened_targets": 3
   },
   "39-89-312": {
    "tier": "estimated",
    "dunes": 24,
-   "vectors": 0,
+   "vectors": 318,
    "targets": 102,
    "threatened_targets": 0
   },
   "39-89-313": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 32,
    "threatened_targets": 0
   },
   "39-89-314": {
    "tier": "estimated",
    "dunes": 42,
-   "vectors": 0,
+   "vectors": 319,
    "targets": 145,
    "threatened_targets": 3
   },
   "39-89-316": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 317,
    "targets": 432,
    "threatened_targets": 3
   },
   "39-89-317": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 184,
    "targets": 902,
    "threatened_targets": 1
   },
   "39-90-300": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 64,
    "targets": 17,
    "threatened_targets": 4
   },
   "39-90-301": {
    "tier": "estimated",
    "dunes": 34,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-90-302": {
    "tier": "estimated",
    "dunes": 24,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-90-303": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 318,
    "targets": 228,
    "threatened_targets": 0
   },
   "39-90-304": {
    "tier": "estimated",
    "dunes": 131,
-   "vectors": 0,
+   "vectors": 309,
    "targets": 131,
    "threatened_targets": 2
   },
@@ -2005,63 +2005,63 @@
   "39-90-306": {
    "tier": "estimated",
    "dunes": 77,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 99,
    "threatened_targets": 3
   },
   "39-90-307": {
    "tier": "estimated",
    "dunes": 93,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 55,
    "threatened_targets": 1
   },
   "39-90-308": {
    "tier": "estimated",
    "dunes": 87,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 3,
    "threatened_targets": 0
   },
   "39-90-309": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "39-90-310": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-90-311": {
    "tier": "estimated",
    "dunes": 27,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 70,
    "threatened_targets": 3
   },
   "39-90-312": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 318,
    "targets": 159,
    "threatened_targets": 1
   },
   "39-90-313": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 316,
    "targets": 461,
    "threatened_targets": 4
   },
   "39-90-314": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 79,
    "threatened_targets": 3
   },
@@ -2075,112 +2075,112 @@
   "39-90-317": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 48,
    "targets": 176,
    "threatened_targets": 0
   },
   "39-91-300": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 99,
    "targets": 18,
    "threatened_targets": 3
   },
   "39-91-301": {
    "tier": "estimated",
    "dunes": 28,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-91-302": {
    "tier": "estimated",
    "dunes": 29,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-91-303": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 4,
    "threatened_targets": 0
   },
   "39-91-304": {
    "tier": "estimated",
    "dunes": 28,
-   "vectors": 0,
+   "vectors": 285,
    "targets": 554,
    "threatened_targets": 1
   },
   "39-91-305": {
    "tier": "estimated",
    "dunes": 112,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 31,
    "threatened_targets": 11
   },
   "39-91-306": {
    "tier": "estimated",
    "dunes": 82,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 23,
    "threatened_targets": 3
   },
   "39-91-307": {
    "tier": "estimated",
    "dunes": 93,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 14,
    "threatened_targets": 5
   },
   "39-91-308": {
    "tier": "estimated",
    "dunes": 96,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-91-309": {
    "tier": "estimated",
    "dunes": 55,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-91-311": {
    "tier": "estimated",
    "dunes": 25,
-   "vectors": 0,
+   "vectors": 308,
    "targets": 621,
    "threatened_targets": 10
   },
   "39-91-312": {
    "tier": "estimated",
    "dunes": 20,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 120,
    "threatened_targets": 5
   },
   "39-91-313": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 173,
    "threatened_targets": 2
   },
   "39-91-314": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 306,
    "targets": 555,
    "threatened_targets": 0
   },
   "39-91-315": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 120,
    "threatened_targets": 0
   },
@@ -2194,147 +2194,147 @@
   "39-91-318": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 86,
    "targets": 87,
    "threatened_targets": 0
   },
   "39-92-300": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 133,
    "targets": 17,
    "threatened_targets": 0
   },
   "39-92-301": {
    "tier": "estimated",
    "dunes": 44,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 5,
    "threatened_targets": 0
   },
   "39-92-302": {
    "tier": "estimated",
    "dunes": 42,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 3,
    "threatened_targets": 0
   },
   "39-92-303": {
    "tier": "estimated",
    "dunes": 29,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 25,
    "threatened_targets": 0
   },
   "39-92-304": {
    "tier": "estimated",
    "dunes": 20,
-   "vectors": 0,
+   "vectors": 285,
    "targets": 874,
    "threatened_targets": 1
   },
   "39-92-305": {
    "tier": "estimated",
    "dunes": 88,
-   "vectors": 0,
+   "vectors": 302,
    "targets": 263,
    "threatened_targets": 5
   },
   "39-92-306": {
    "tier": "estimated",
    "dunes": 90,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-92-307": {
    "tier": "estimated",
    "dunes": 130,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 41,
    "threatened_targets": 6
   },
   "39-92-308": {
    "tier": "estimated",
    "dunes": 102,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 24,
    "threatened_targets": 1
   },
   "39-92-309": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 307,
    "targets": 152,
    "threatened_targets": 2
   },
   "39-92-311": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 247,
    "targets": 4357,
    "threatened_targets": 2
   },
   "39-92-312": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 311,
    "targets": 451,
    "threatened_targets": 2
   },
   "39-92-313": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 38,
    "threatened_targets": 1
   },
   "39-92-314": {
    "tier": "estimated",
    "dunes": 25,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 97,
    "threatened_targets": 1
   },
   "39-92-315": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 315,
    "targets": 394,
    "threatened_targets": 3
   },
   "39-92-318": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 280,
    "targets": 82,
    "threatened_targets": 0
   },
   "39-92-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 86,
    "targets": 140,
    "threatened_targets": 0
   },
   "39-93-300": {
    "tier": "estimated",
    "dunes": 18,
-   "vectors": 0,
+   "vectors": 169,
    "targets": 22,
    "threatened_targets": 6
   },
   "39-93-301": {
    "tier": "estimated",
    "dunes": 51,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 67,
    "threatened_targets": 5
   },
   "39-93-302": {
    "tier": "estimated",
    "dunes": 27,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 291,
    "threatened_targets": 10
   },
@@ -2348,21 +2348,21 @@
   "39-93-304": {
    "tier": "estimated",
    "dunes": 22,
-   "vectors": 0,
+   "vectors": 301,
    "targets": 1273,
    "threatened_targets": 5
   },
   "39-93-305": {
    "tier": "estimated",
    "dunes": 41,
-   "vectors": 0,
+   "vectors": 270,
    "targets": 951,
    "threatened_targets": 50
   },
   "39-93-306": {
    "tier": "estimated",
    "dunes": 120,
-   "vectors": 0,
+   "vectors": 283,
    "targets": 283,
    "threatened_targets": 3
   },
@@ -2376,14 +2376,14 @@
   "39-93-308": {
    "tier": "estimated",
    "dunes": 82,
-   "vectors": 0,
+   "vectors": 312,
    "targets": 68,
    "threatened_targets": 5
   },
   "39-93-309": {
    "tier": "estimated",
    "dunes": 28,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 15,
    "threatened_targets": 0
   },
@@ -2397,63 +2397,63 @@
   "39-93-311": {
    "tier": "estimated",
    "dunes": 33,
-   "vectors": 0,
+   "vectors": 309,
    "targets": 897,
    "threatened_targets": 14
   },
   "39-93-312": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 162,
    "threatened_targets": 2
   },
   "39-93-313": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 319,
    "targets": 162,
    "threatened_targets": 6
   },
   "39-93-314": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 99,
    "threatened_targets": 1
   },
   "39-93-315": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 76,
    "threatened_targets": 3
   },
   "39-93-318": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 266,
    "targets": 145,
    "threatened_targets": 0
   },
   "39-93-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 145,
    "targets": 306,
    "threatened_targets": 0
   },
   "39-94-300": {
    "tier": "estimated",
    "dunes": 21,
-   "vectors": 0,
+   "vectors": 203,
    "targets": 17,
    "threatened_targets": 1
   },
   "39-94-301": {
    "tier": "estimated",
    "dunes": 50,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 3,
    "threatened_targets": 0
   },
@@ -2467,903 +2467,903 @@
   "39-94-304": {
    "tier": "estimated",
    "dunes": 32,
-   "vectors": 0,
+   "vectors": 311,
    "targets": 584,
    "threatened_targets": 21
   },
   "39-94-305": {
    "tier": "estimated",
    "dunes": 145,
-   "vectors": 0,
+   "vectors": 315,
    "targets": 236,
    "threatened_targets": 0
   },
   "39-94-306": {
    "tier": "estimated",
    "dunes": 101,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 4,
    "threatened_targets": 2
   },
   "39-94-307": {
    "tier": "estimated",
    "dunes": 90,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 7,
    "threatened_targets": 4
   },
   "39-94-308": {
    "tier": "estimated",
    "dunes": 37,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 11,
    "threatened_targets": 0
   },
   "39-94-309": {
    "tier": "estimated",
    "dunes": 79,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 8,
    "threatened_targets": 2
   },
   "39-94-310": {
    "tier": "estimated",
    "dunes": 123,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 83,
    "threatened_targets": 8
   },
   "39-94-311": {
    "tier": "estimated",
    "dunes": 67,
-   "vectors": 0,
+   "vectors": 321,
    "targets": 80,
    "threatened_targets": 3
   },
   "39-94-312": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 49,
    "threatened_targets": 4
   },
   "39-94-313": {
    "tier": "estimated",
    "dunes": 20,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 53,
    "threatened_targets": 0
   },
   "39-94-314": {
    "tier": "estimated",
    "dunes": 18,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 74,
    "threatened_targets": 1
   },
   "39-94-315": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 145,
    "threatened_targets": 0
   },
   "39-94-316": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 319,
    "targets": 225,
    "threatened_targets": 0
   },
   "39-94-317": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 77,
    "targets": 55,
    "threatened_targets": 0
   },
   "39-94-318": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 245,
    "targets": 158,
    "threatened_targets": 0
   },
   "39-94-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 102,
    "targets": 99,
    "threatened_targets": 0
   },
   "39-95-300": {
    "tier": "estimated",
    "dunes": 31,
-   "vectors": 0,
+   "vectors": 237,
    "targets": 18,
    "threatened_targets": 2
   },
   "39-95-301": {
    "tier": "estimated",
    "dunes": 53,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 59,
    "threatened_targets": 2
   },
   "39-95-303": {
    "tier": "estimated",
    "dunes": 32,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 108,
    "threatened_targets": 4
   },
   "39-95-304": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 312,
    "targets": 677,
    "threatened_targets": 6
   },
   "39-95-305": {
    "tier": "estimated",
    "dunes": 115,
-   "vectors": 0,
+   "vectors": 310,
    "targets": 211,
    "threatened_targets": 3
   },
   "39-95-306": {
    "tier": "estimated",
    "dunes": 76,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-95-307": {
    "tier": "estimated",
    "dunes": 94,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 5,
    "threatened_targets": 0
   },
   "39-95-308": {
    "tier": "estimated",
    "dunes": 86,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 13,
    "threatened_targets": 0
   },
   "39-95-309": {
    "tier": "estimated",
    "dunes": 99,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 41,
    "threatened_targets": 0
   },
   "39-95-310": {
    "tier": "estimated",
    "dunes": 148,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 3,
    "threatened_targets": 0
   },
   "39-95-311": {
    "tier": "estimated",
    "dunes": 68,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 30,
    "threatened_targets": 1
   },
   "39-95-312": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 56,
    "threatened_targets": 0
   },
   "39-95-313": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 5,
    "threatened_targets": 1
   },
   "39-95-314": {
    "tier": "estimated",
    "dunes": 46,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 35,
    "threatened_targets": 0
   },
   "39-95-315": {
    "tier": "estimated",
    "dunes": 85,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 18,
    "threatened_targets": 0
   },
   "39-95-316": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 30,
    "threatened_targets": 1
   },
   "39-95-317": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 148,
    "targets": 46,
    "threatened_targets": 0
   },
   "39-95-318": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 106,
    "targets": 94,
    "threatened_targets": 0
   },
   "40-23-300": {
    "tier": "estimated",
    "dunes": 54,
-   "vectors": 0,
+   "vectors": 292,
    "targets": 39,
    "threatened_targets": 3
   },
   "40-23-301": {
    "tier": "estimated",
    "dunes": 45,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-23-302": {
    "tier": "estimated",
    "dunes": 33,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 179,
    "threatened_targets": 0
   },
   "40-23-303": {
    "tier": "estimated",
    "dunes": 24,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 268,
    "threatened_targets": 2
   },
   "40-23-304": {
    "tier": "estimated",
    "dunes": 55,
-   "vectors": 0,
+   "vectors": 311,
    "targets": 680,
    "threatened_targets": 9
   },
   "40-23-305": {
    "tier": "estimated",
    "dunes": 70,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 24,
    "threatened_targets": 6
   },
   "40-23-306": {
    "tier": "estimated",
    "dunes": 102,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 9
   },
   "40-23-307": {
    "tier": "estimated",
    "dunes": 60,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 26,
    "threatened_targets": 1
   },
   "40-23-308": {
    "tier": "estimated",
    "dunes": 113,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 41,
    "threatened_targets": 14
   },
   "40-23-309": {
    "tier": "estimated",
    "dunes": 147,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 12,
    "threatened_targets": 9
   },
   "40-23-310": {
    "tier": "estimated",
    "dunes": 115,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 23,
    "threatened_targets": 2
   },
   "40-23-311": {
    "tier": "estimated",
    "dunes": 37,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 3,
    "threatened_targets": 0
   },
   "40-23-312": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 9,
    "threatened_targets": 0
   },
   "40-23-313": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 35,
    "threatened_targets": 2
   },
   "40-23-314": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-23-315": {
    "tier": "estimated",
    "dunes": 92,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 0
   },
   "40-23-316": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-23-317": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 222,
    "targets": 97,
    "threatened_targets": 4
   },
   "40-23-318": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 93,
    "targets": 52,
    "threatened_targets": 0
   },
   "40-24-300": {
    "tier": "estimated",
    "dunes": 60,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 18,
    "threatened_targets": 2
   },
   "40-24-301": {
    "tier": "estimated",
    "dunes": 46,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 21,
    "threatened_targets": 0
   },
   "40-24-302": {
    "tier": "estimated",
    "dunes": 26,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 131,
    "threatened_targets": 0
   },
   "40-24-303": {
    "tier": "estimated",
    "dunes": 18,
-   "vectors": 0,
+   "vectors": 309,
    "targets": 483,
    "threatened_targets": 2
   },
   "40-24-304": {
    "tier": "estimated",
    "dunes": 66,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 87,
    "threatened_targets": 0
   },
   "40-24-305": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 32,
    "threatened_targets": 0
   },
   "40-24-306": {
    "tier": "estimated",
    "dunes": 44,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 46,
    "threatened_targets": 9
   },
   "40-24-307": {
    "tier": "estimated",
    "dunes": 49,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 34,
    "threatened_targets": 2
   },
   "40-24-308": {
    "tier": "estimated",
    "dunes": 69,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-24-309": {
    "tier": "estimated",
    "dunes": 112,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 9,
    "threatened_targets": 0
   },
   "40-24-310": {
    "tier": "estimated",
    "dunes": 74,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-24-311": {
    "tier": "estimated",
    "dunes": 36,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 10,
    "threatened_targets": 0
   },
   "40-24-312": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 35,
    "threatened_targets": 0
   },
   "40-24-313": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 18,
    "threatened_targets": 0
   },
   "40-24-314": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-24-315": {
    "tier": "estimated",
    "dunes": 69,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 8,
    "threatened_targets": 0
   },
   "40-24-316": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 21,
    "threatened_targets": 0
   },
   "40-24-317": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 101,
    "threatened_targets": 0
   },
   "40-24-318": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 195,
    "targets": 71,
    "threatened_targets": 0
   },
   "40-24-319": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 137,
    "targets": 141,
    "threatened_targets": 1
   },
   "40-24-320": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 81,
    "targets": 81,
    "threatened_targets": 0
   },
   "40-25-299": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 72,
    "targets": 18,
    "threatened_targets": 0
   },
   "40-25-300": {
    "tier": "estimated",
    "dunes": 43,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-25-301": {
    "tier": "estimated",
    "dunes": 32,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 3,
    "threatened_targets": 0
   },
   "40-25-302": {
    "tier": "estimated",
    "dunes": 21,
-   "vectors": 0,
+   "vectors": 318,
    "targets": 318,
    "threatened_targets": 2
   },
   "40-25-303": {
    "tier": "estimated",
    "dunes": 67,
-   "vectors": 0,
+   "vectors": 313,
    "targets": 185,
    "threatened_targets": 0
   },
   "40-25-304": {
    "tier": "estimated",
    "dunes": 77,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-25-305": {
    "tier": "estimated",
    "dunes": 59,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-25-306": {
    "tier": "estimated",
    "dunes": 31,
-   "vectors": 0,
+   "vectors": 319,
    "targets": 174,
    "threatened_targets": 2
   },
   "40-25-307": {
    "tier": "estimated",
    "dunes": 26,
-   "vectors": 0,
+   "vectors": 321,
    "targets": 147,
    "threatened_targets": 1
   },
   "40-25-308": {
    "tier": "estimated",
    "dunes": 58,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-25-309": {
    "tier": "estimated",
    "dunes": 66,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-25-310": {
    "tier": "estimated",
    "dunes": 95,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-25-311": {
    "tier": "estimated",
    "dunes": 31,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-25-312": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 5,
    "threatened_targets": 0
   },
   "40-25-313": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 32,
    "threatened_targets": 5
   },
   "40-25-314": {
    "tier": "estimated",
    "dunes": 39,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 32,
    "threatened_targets": 0
   },
   "40-25-315": {
    "tier": "estimated",
    "dunes": 77,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 21,
    "threatened_targets": 3
   },
   "40-25-316": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 0
   },
   "40-25-317": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 29,
    "threatened_targets": 0
   },
   "40-25-318": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 303,
    "targets": 106,
    "threatened_targets": 0
   },
   "40-25-319": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 272,
    "targets": 146,
    "threatened_targets": 0
   },
   "40-25-320": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 186,
    "targets": 145,
    "threatened_targets": 0
   },
   "40-26-299": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 121,
    "targets": 17,
    "threatened_targets": 2
   },
   "40-26-300": {
    "tier": "estimated",
    "dunes": 35,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-26-301": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 98,
    "threatened_targets": 1
   },
   "40-26-302": {
    "tier": "estimated",
    "dunes": 26,
-   "vectors": 0,
+   "vectors": 316,
    "targets": 318,
    "threatened_targets": 1
   },
   "40-26-303": {
    "tier": "estimated",
    "dunes": 103,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 44,
    "threatened_targets": 7
   },
   "40-26-304": {
    "tier": "estimated",
    "dunes": 105,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 40,
    "threatened_targets": 7
   },
   "40-26-305": {
    "tier": "estimated",
    "dunes": 67,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 23,
    "threatened_targets": 2
   },
   "40-26-306": {
    "tier": "estimated",
    "dunes": 35,
-   "vectors": 0,
+   "vectors": 319,
    "targets": 160,
    "threatened_targets": 1
   },
   "40-26-307": {
    "tier": "estimated",
    "dunes": 48,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 38,
    "threatened_targets": 5
   },
   "40-26-308": {
    "tier": "estimated",
    "dunes": 51,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 10,
    "threatened_targets": 0
   },
   "40-26-309": {
    "tier": "estimated",
    "dunes": 44,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-26-310": {
    "tier": "estimated",
    "dunes": 49,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-26-311": {
    "tier": "estimated",
    "dunes": 46,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 5,
    "threatened_targets": 1
   },
   "40-26-312": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 26,
    "threatened_targets": 0
   },
   "40-26-313": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 45,
    "threatened_targets": 2
   },
   "40-26-314": {
    "tier": "estimated",
    "dunes": 36,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 29,
    "threatened_targets": 1
   },
   "40-26-315": {
    "tier": "estimated",
    "dunes": 35,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 13,
    "threatened_targets": 0
   },
   "40-26-316": {
    "tier": "estimated",
    "dunes": 118,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 15,
    "threatened_targets": 2
   },
   "40-26-317": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 107,
    "threatened_targets": 2
   },
   "40-26-318": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 207,
    "threatened_targets": 1
   },
   "40-26-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 179,
    "targets": 58,
    "threatened_targets": 0
   },
   "40-26-320": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 173,
    "targets": 46,
    "threatened_targets": 0
   },
   "40-26-321": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 90,
    "targets": 53,
    "threatened_targets": 0
   },
   "40-27-299": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 169,
    "targets": 39,
    "threatened_targets": 7
   },
   "40-27-300": {
    "tier": "estimated",
    "dunes": 26,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 31,
    "threatened_targets": 1
   },
   "40-27-301": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 190,
    "threatened_targets": 5
   },
   "40-27-302": {
    "tier": "estimated",
    "dunes": 119,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 4
   },
   "40-27-303": {
    "tier": "estimated",
    "dunes": 97,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 5
   },
   "40-27-304": {
    "tier": "estimated",
    "dunes": 76,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 27,
    "threatened_targets": 2
   },
   "40-27-305": {
    "tier": "estimated",
    "dunes": 54,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 72,
    "threatened_targets": 2
   },
   "40-27-306": {
    "tier": "estimated",
    "dunes": 33,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 86,
    "threatened_targets": 10
   },
   "40-27-307": {
    "tier": "estimated",
    "dunes": 56,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 4
   },
   "40-27-308": {
    "tier": "estimated",
    "dunes": 28,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 20,
    "threatened_targets": 0
   },
@@ -3377,161 +3377,161 @@
   "40-27-310": {
    "tier": "estimated",
    "dunes": 18,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 21,
    "threatened_targets": 1
   },
   "40-27-311": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 207,
    "threatened_targets": 2
   },
   "40-27-312": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 108,
    "threatened_targets": 1
   },
   "40-27-313": {
    "tier": "estimated",
    "dunes": 28,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 33,
    "threatened_targets": 4
   },
   "40-27-314": {
    "tier": "estimated",
    "dunes": 33,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 26,
    "threatened_targets": 0
   },
   "40-27-315": {
    "tier": "estimated",
    "dunes": 21,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 14,
    "threatened_targets": 0
   },
   "40-27-316": {
    "tier": "estimated",
    "dunes": 37,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 56,
    "threatened_targets": 6
   },
   "40-27-317": {
    "tier": "estimated",
    "dunes": 49,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 154,
    "threatened_targets": 7
   },
   "40-27-318": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 319,
    "targets": 155,
    "threatened_targets": 2
   },
   "40-27-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 188,
    "targets": 107,
    "threatened_targets": 0
   },
   "40-27-320": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 61,
    "targets": 18,
    "threatened_targets": 0
   },
   "40-27-321": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 105,
    "targets": 1380,
    "threatened_targets": 0
   },
   "40-27-322": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 47,
    "targets": 16087,
    "threatened_targets": 0
   },
   "40-28-299": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 216,
    "targets": 39,
    "threatened_targets": 0
   },
   "40-28-300": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 52,
    "threatened_targets": 2
   },
   "40-28-301": {
    "tier": "estimated",
    "dunes": 34,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 28,
    "threatened_targets": 5
   },
   "40-28-302": {
    "tier": "estimated",
    "dunes": 79,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 4,
    "threatened_targets": 1
   },
   "40-28-303": {
    "tier": "estimated",
    "dunes": 81,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 2
   },
   "40-28-304": {
    "tier": "estimated",
    "dunes": 81,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 12,
    "threatened_targets": 0
   },
   "40-28-305": {
    "tier": "estimated",
    "dunes": 52,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-28-306": {
    "tier": "estimated",
    "dunes": 38,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 34,
    "threatened_targets": 8
   },
   "40-28-307": {
    "tier": "estimated",
    "dunes": 43,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-28-308": {
    "tier": "estimated",
    "dunes": 43,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
@@ -3545,56 +3545,56 @@
   "40-28-310": {
    "tier": "estimated",
    "dunes": 20,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-28-311": {
    "tier": "estimated",
    "dunes": 26,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 81,
    "threatened_targets": 0
   },
   "40-28-312": {
    "tier": "estimated",
    "dunes": 25,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 15,
    "threatened_targets": 0
   },
   "40-28-313": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 41,
    "threatened_targets": 1
   },
   "40-28-314": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 159,
    "threatened_targets": 10
   },
   "40-28-315": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 26,
    "threatened_targets": 0
   },
   "40-28-316": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 102,
    "threatened_targets": 0
   },
   "40-28-317": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 194,
    "threatened_targets": 1
   },
@@ -3608,98 +3608,98 @@
   "40-28-319": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 290,
    "targets": 822,
    "threatened_targets": 1
   },
   "40-28-320": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 86,
    "targets": 1841,
    "threatened_targets": 0
   },
   "40-28-321": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 85,
    "targets": 7889,
    "threatened_targets": 0
   },
   "40-28-322": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 73,
    "targets": 8761,
    "threatened_targets": 0
   },
   "40-28-323": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 72,
    "targets": 3366,
    "threatened_targets": 7
   },
   "40-29-299": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 263,
    "targets": 57,
    "threatened_targets": 0
   },
   "40-29-300": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 47,
    "threatened_targets": 0
   },
   "40-29-301": {
    "tier": "estimated",
    "dunes": 60,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 9,
    "threatened_targets": 0
   },
   "40-29-302": {
    "tier": "estimated",
    "dunes": 37,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-29-303": {
    "tier": "estimated",
    "dunes": 63,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 6,
    "threatened_targets": 0
   },
   "40-29-304": {
    "tier": "estimated",
    "dunes": 63,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 4
   },
   "40-29-305": {
    "tier": "estimated",
    "dunes": 54,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 2,
    "threatened_targets": 1
   },
   "40-29-306": {
    "tier": "estimated",
    "dunes": 47,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 38,
    "threatened_targets": 0
   },
   "40-29-307": {
    "tier": "estimated",
    "dunes": 72,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
@@ -3720,616 +3720,616 @@
   "40-29-310": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 9,
    "threatened_targets": 1
   },
   "40-29-311": {
    "tier": "estimated",
    "dunes": 29,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 8,
    "threatened_targets": 2
   },
   "40-29-312": {
    "tier": "estimated",
    "dunes": 31,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-29-313": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 20,
    "threatened_targets": 1
   },
   "40-29-314": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 11,
    "threatened_targets": 0
   },
   "40-29-315": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 6,
    "threatened_targets": 0
   },
   "40-29-316": {
    "tier": "estimated",
    "dunes": 20,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-29-317": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 55,
    "threatened_targets": 0
   },
   "40-29-318": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 144,
    "threatened_targets": 1
   },
   "40-29-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 279,
    "targets": 1293,
    "threatened_targets": 0
   },
   "40-29-320": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 143,
    "targets": 14139,
    "threatened_targets": 0
   },
   "40-29-321": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 99,
    "targets": 15103,
    "threatened_targets": 0
   },
   "40-29-322": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 119,
    "targets": 1162,
    "threatened_targets": 0
   },
   "40-29-323": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 73,
    "targets": 696,
    "threatened_targets": 0
   },
   "40-29-324": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 32,
    "targets": 275,
    "threatened_targets": 0
   },
   "40-30-299": {
    "tier": "estimated",
    "dunes": 26,
-   "vectors": 0,
+   "vectors": 310,
    "targets": 82,
    "threatened_targets": 1
   },
   "40-30-300": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 46,
    "threatened_targets": 0
   },
   "40-30-301": {
    "tier": "estimated",
    "dunes": 35,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-30-302": {
    "tier": "estimated",
    "dunes": 40,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-30-303": {
    "tier": "estimated",
    "dunes": 63,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 20,
    "threatened_targets": 2
   },
   "40-30-304": {
    "tier": "estimated",
    "dunes": 43,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-30-305": {
    "tier": "estimated",
    "dunes": 41,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 10,
    "threatened_targets": 1
   },
   "40-30-306": {
    "tier": "estimated",
    "dunes": 90,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 30,
    "threatened_targets": 0
   },
   "40-30-307": {
    "tier": "estimated",
    "dunes": 89,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 2,
    "threatened_targets": 0
   },
   "40-30-308": {
    "tier": "estimated",
    "dunes": 90,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-30-309": {
    "tier": "estimated",
    "dunes": 32,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-30-310": {
    "tier": "estimated",
    "dunes": 30,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-30-311": {
    "tier": "estimated",
    "dunes": 35,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 27,
    "threatened_targets": 6
   },
   "40-30-312": {
    "tier": "estimated",
    "dunes": 22,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 5,
    "threatened_targets": 0
   },
   "40-30-313": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 6,
    "threatened_targets": 0
   },
   "40-30-314": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-30-315": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 21,
    "threatened_targets": 0
   },
   "40-30-316": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 18,
    "threatened_targets": 0
   },
   "40-30-317": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 71,
    "threatened_targets": 0
   },
   "40-30-318": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 321,
    "targets": 299,
    "threatened_targets": 9
   },
   "40-30-319": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 249,
    "targets": 2429,
    "threatened_targets": 0
   },
   "40-30-320": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 198,
    "targets": 15544,
    "threatened_targets": 0
   },
   "40-30-321": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 213,
    "targets": 15557,
    "threatened_targets": 6
   },
   "40-30-322": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 113,
    "targets": 9164,
    "threatened_targets": 0
   },
   "40-30-323": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 48,
    "targets": 295,
    "threatened_targets": 0
   },
   "40-30-324": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 50,
    "targets": 38,
    "threatened_targets": 0
   },
   "40-31-300": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 168,
    "threatened_targets": 0
   },
   "40-31-301": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-31-302": {
    "tier": "estimated",
    "dunes": 26,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-31-303": {
    "tier": "estimated",
    "dunes": 40,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 18,
    "threatened_targets": 2
   },
   "40-31-304": {
    "tier": "estimated",
    "dunes": 20,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 2,
    "threatened_targets": 0
   },
   "40-31-305": {
    "tier": "estimated",
    "dunes": 34,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 79,
    "threatened_targets": 6
   },
   "40-31-306": {
    "tier": "estimated",
    "dunes": 86,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 62,
    "threatened_targets": 14
   },
   "40-31-307": {
    "tier": "estimated",
    "dunes": 77,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 4,
    "threatened_targets": 0
   },
   "40-31-308": {
    "tier": "estimated",
    "dunes": 70,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 22,
    "threatened_targets": 3
   },
   "40-31-309": {
    "tier": "estimated",
    "dunes": 25,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 13,
    "threatened_targets": 1
   },
   "40-31-310": {
    "tier": "estimated",
    "dunes": 29,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-31-311": {
    "tier": "estimated",
    "dunes": 56,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 41,
    "threatened_targets": 6
   },
   "40-31-312": {
    "tier": "estimated",
    "dunes": 43,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 20,
    "threatened_targets": 0
   },
   "40-31-313": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-31-314": {
    "tier": "estimated",
    "dunes": 27,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-31-315": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-31-316": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-31-317": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 18,
    "threatened_targets": 0
   },
   "40-31-318": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 316,
    "targets": 676,
    "threatened_targets": 12
   },
   "40-31-319": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 245,
    "targets": 2871,
    "threatened_targets": 0
   },
   "40-31-320": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 254,
    "targets": 8343,
    "threatened_targets": 0
   },
   "40-31-321": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 213,
    "targets": 8689,
    "threatened_targets": 0
   },
   "40-31-323": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 221,
    "targets": 3179,
    "threatened_targets": 0
   },
   "40-31-324": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 198,
    "targets": 1360,
    "threatened_targets": 4
   },
   "40-31-325": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 203,
    "targets": 638,
    "threatened_targets": 0
   },
   "40-31-326": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 103,
    "targets": 1085,
    "threatened_targets": 2
   },
   "40-32-300": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 163,
    "threatened_targets": 0
   },
   "40-32-301": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 5,
    "threatened_targets": 0
   },
   "40-32-302": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-32-303": {
    "tier": "estimated",
    "dunes": 24,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-32-304": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 17,
    "threatened_targets": 2
   },
   "40-32-305": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 32,
    "threatened_targets": 0
   },
   "40-32-306": {
    "tier": "estimated",
    "dunes": 18,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 27,
    "threatened_targets": 2
   },
   "40-32-307": {
    "tier": "estimated",
    "dunes": 73,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 9,
    "threatened_targets": 3
   },
   "40-32-308": {
    "tier": "estimated",
    "dunes": 36,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-32-309": {
    "tier": "estimated",
    "dunes": 40,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 11,
    "threatened_targets": 1
   },
   "40-32-310": {
    "tier": "estimated",
    "dunes": 61,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 35,
    "threatened_targets": 2
   },
   "40-32-311": {
    "tier": "estimated",
    "dunes": 99,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 48,
    "threatened_targets": 8
   },
   "40-32-312": {
    "tier": "estimated",
    "dunes": 57,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 53,
    "threatened_targets": 4
   },
   "40-32-313": {
    "tier": "estimated",
    "dunes": 22,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 0
   },
   "40-32-314": {
    "tier": "estimated",
    "dunes": 25,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 35,
    "threatened_targets": 0
   },
   "40-32-315": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 46,
    "threatened_targets": 1
   },
   "40-32-316": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 28,
    "threatened_targets": 0
   },
   "40-32-317": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 54,
    "threatened_targets": 0
   },
   "40-32-318": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 435,
    "threatened_targets": 3
   },
   "40-32-319": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 296,
    "targets": 810,
    "threatened_targets": 1
   },
   "40-32-320": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 308,
    "targets": 3630,
    "threatened_targets": 0
   },
@@ -4343,189 +4343,189 @@
   "40-32-323": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 285,
    "targets": 1100,
    "threatened_targets": 3
   },
   "40-32-324": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 268,
    "targets": 1202,
    "threatened_targets": 2
   },
   "40-32-325": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 276,
    "targets": 2146,
    "threatened_targets": 3
   },
   "40-32-327": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 57,
    "targets": 199,
    "threatened_targets": 0
   },
   "40-33-298": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 139,
    "targets": 18,
    "threatened_targets": 5
   },
   "40-33-299": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 21,
    "threatened_targets": 0
   },
   "40-33-300": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 50,
    "threatened_targets": 0
   },
   "40-33-301": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "40-33-302": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-33-303": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 2,
    "threatened_targets": 0
   },
   "40-33-304": {
    "tier": "estimated",
    "dunes": 21,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-33-305": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-33-306": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 5,
    "threatened_targets": 3
   },
   "40-33-307": {
    "tier": "estimated",
    "dunes": 24,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 0
   },
   "40-33-308": {
    "tier": "estimated",
    "dunes": 48,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "40-33-309": {
    "tier": "estimated",
    "dunes": 61,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-33-310": {
    "tier": "estimated",
    "dunes": 89,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 20,
    "threatened_targets": 0
   },
   "40-33-311": {
    "tier": "estimated",
    "dunes": 52,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-33-312": {
    "tier": "estimated",
    "dunes": 76,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-33-313": {
    "tier": "estimated",
    "dunes": 28,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-33-314": {
    "tier": "estimated",
    "dunes": 27,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-33-315": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-33-316": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 48,
    "threatened_targets": 0
   },
   "40-33-317": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 167,
    "threatened_targets": 5
   },
   "40-33-318": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 317,
    "targets": 775,
    "threatened_targets": 1
   },
   "40-33-319": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 315,
    "targets": 610,
    "threatened_targets": 0
   },
   "40-33-320": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 549,
    "threatened_targets": 2
   },
@@ -4539,91 +4539,91 @@
   "40-33-322": {
    "tier": "estimated",
    "dunes": 15,
-   "vectors": 0,
+   "vectors": 316,
    "targets": 514,
    "threatened_targets": 23
   },
   "40-33-323": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 310,
    "targets": 788,
    "threatened_targets": 2
   },
   "40-33-324": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 279,
    "targets": 635,
    "threatened_targets": 0
   },
   "40-33-325": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 299,
    "targets": 535,
    "threatened_targets": 2
   },
   "40-33-327": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 199,
    "targets": 777,
    "threatened_targets": 0
   },
   "40-34-298": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 186,
    "targets": 28,
    "threatened_targets": 0
   },
   "40-34-299": {
    "tier": "estimated",
    "dunes": 29,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 11,
    "threatened_targets": 0
   },
   "40-34-300": {
    "tier": "estimated",
    "dunes": 23,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 21,
    "threatened_targets": 0
   },
   "40-34-301": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "40-34-302": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-34-303": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-34-305": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-34-306": {
    "tier": "estimated",
    "dunes": 40,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 28,
    "threatened_targets": 0
   },
@@ -4658,56 +4658,56 @@
   "40-34-311": {
    "tier": "estimated",
    "dunes": 34,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 10,
    "threatened_targets": 2
   },
   "40-34-312": {
    "tier": "estimated",
    "dunes": 70,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-34-313": {
    "tier": "estimated",
    "dunes": 41,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 3,
    "threatened_targets": 0
   },
   "40-34-314": {
    "tier": "estimated",
    "dunes": 37,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-34-315": {
    "tier": "estimated",
    "dunes": 20,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-34-316": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 18,
    "threatened_targets": 0
   },
   "40-34-317": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 76,
    "threatened_targets": 0
   },
   "40-34-318": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 944,
    "threatened_targets": 2
   },
@@ -4742,91 +4742,91 @@
   "40-34-323": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 314,
    "targets": 464,
    "threatened_targets": 4
   },
   "40-34-324": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 146,
    "threatened_targets": 0
   },
   "40-34-325": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 307,
    "targets": 149,
    "threatened_targets": 2
   },
   "40-34-326": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 310,
    "targets": 287,
    "threatened_targets": 2
   },
   "40-34-327": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 291,
    "targets": 601,
    "threatened_targets": 0
   },
   "40-35-298": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 234,
    "targets": 57,
    "threatened_targets": 0
   },
   "40-35-299": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 133,
    "threatened_targets": 0
   },
   "40-35-300": {
    "tier": "estimated",
    "dunes": 34,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 143,
    "threatened_targets": 0
   },
   "40-35-301": {
    "tier": "estimated",
    "dunes": 22,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-35-302": {
    "tier": "estimated",
    "dunes": 39,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
   "40-35-303": {
    "tier": "estimated",
    "dunes": 27,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 2,
    "threatened_targets": 0
   },
   "40-35-305": {
    "tier": "estimated",
    "dunes": 34,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 4,
    "threatened_targets": 0
   },
   "40-35-306": {
    "tier": "estimated",
    "dunes": 81,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 21,
    "threatened_targets": 0
   },
@@ -4861,7 +4861,7 @@
   "40-35-311": {
    "tier": "estimated",
    "dunes": 30,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 27,
    "threatened_targets": 0
   },
@@ -4875,42 +4875,42 @@
   "40-35-313": {
    "tier": "estimated",
    "dunes": 24,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 27,
    "threatened_targets": 0
   },
   "40-35-314": {
    "tier": "estimated",
    "dunes": 26,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 14,
    "threatened_targets": 0
   },
   "40-35-315": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 33,
    "threatened_targets": 0
   },
   "40-35-316": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 44,
    "threatened_targets": 0
   },
   "40-35-317": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 142,
    "threatened_targets": 0
   },
   "40-35-318": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 304,
    "targets": 988,
    "threatened_targets": 5
   },
@@ -4945,84 +4945,84 @@
   "40-35-323": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 309,
    "targets": 307,
    "threatened_targets": 0
   },
   "40-35-324": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 306,
    "targets": 156,
    "threatened_targets": 0
   },
   "40-35-325": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 266,
    "targets": 434,
    "threatened_targets": 1
   },
   "40-35-326": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 207,
    "threatened_targets": 4
   },
   "40-35-327": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 207,
    "targets": 527,
    "threatened_targets": 0
   },
   "40-36-298": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 267,
    "targets": 71,
    "threatened_targets": 0
   },
   "40-36-299": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 118,
    "threatened_targets": 1
   },
   "40-36-300": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-36-301": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-36-302": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-36-303": {
    "tier": "estimated",
    "dunes": 31,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-36-304": {
    "tier": "estimated",
    "dunes": 45,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
@@ -5036,7 +5036,7 @@
   "40-36-306": {
    "tier": "estimated",
    "dunes": 53,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 1,
    "threatened_targets": 0
   },
@@ -5071,7 +5071,7 @@
   "40-36-311": {
    "tier": "estimated",
    "dunes": 20,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 12,
    "threatened_targets": 0
   },
@@ -5085,42 +5085,42 @@
   "40-36-313": {
    "tier": "estimated",
    "dunes": 34,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-36-314": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 7,
    "threatened_targets": 0
   },
   "40-36-315": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 56,
    "threatened_targets": 1
   },
   "40-36-316": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 108,
    "threatened_targets": 0
   },
   "40-36-317": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 315,
    "targets": 277,
    "threatened_targets": 4
   },
   "40-36-318": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 282,
    "targets": 790,
    "threatened_targets": 3
   },
@@ -5155,91 +5155,91 @@
   "40-36-323": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 143,
    "threatened_targets": 0
   },
   "40-36-324": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 318,
    "targets": 358,
    "threatened_targets": 1
   },
   "40-36-325": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 262,
    "threatened_targets": 2
   },
   "40-36-326": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 178,
    "targets": 132,
    "threatened_targets": 3
   },
   "40-37-298": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 54,
    "targets": 25,
    "threatened_targets": 1
   },
   "40-37-299": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 233,
    "targets": 67,
    "threatened_targets": 0
   },
   "40-37-300": {
    "tier": "estimated",
    "dunes": 21,
-   "vectors": 0,
+   "vectors": 264,
    "targets": 36,
    "threatened_targets": 3
   },
   "40-37-301": {
    "tier": "estimated",
    "dunes": 30,
-   "vectors": 0,
+   "vectors": 254,
    "targets": 36,
    "threatened_targets": 2
   },
   "40-37-302": {
    "tier": "estimated",
    "dunes": 21,
-   "vectors": 0,
+   "vectors": 247,
    "targets": 35,
    "threatened_targets": 9
   },
   "40-37-303": {
    "tier": "estimated",
    "dunes": 33,
-   "vectors": 0,
+   "vectors": 276,
    "targets": 36,
    "threatened_targets": 3
   },
   "40-37-304": {
    "tier": "estimated",
    "dunes": 60,
-   "vectors": 0,
+   "vectors": 317,
    "targets": 15,
    "threatened_targets": 0
   },
   "40-37-305": {
    "tier": "estimated",
    "dunes": 34,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 18,
    "threatened_targets": 0
   },
   "40-37-306": {
    "tier": "estimated",
    "dunes": 60,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 0
   },
@@ -5274,56 +5274,56 @@
   "40-37-311": {
    "tier": "estimated",
    "dunes": 57,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-37-312": {
    "tier": "estimated",
    "dunes": 15,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-37-313": {
    "tier": "estimated",
    "dunes": 15,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-37-314": {
    "tier": "estimated",
    "dunes": 15,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 13,
    "threatened_targets": 0
   },
   "40-37-315": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 53,
    "threatened_targets": 0
   },
   "40-37-316": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 322,
    "targets": 34,
    "threatened_targets": 0
   },
   "40-37-317": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 306,
    "targets": 126,
    "threatened_targets": 2
   },
   "40-37-318": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 287,
    "targets": 362,
    "threatened_targets": 2
   },
@@ -5358,175 +5358,175 @@
   "40-37-323": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 265,
    "threatened_targets": 2
   },
   "40-37-324": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 306,
    "targets": 101,
    "threatened_targets": 0
   },
   "40-37-325": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 103,
    "targets": 157,
    "threatened_targets": 0
   },
   "40-38-305": {
    "tier": "estimated",
    "dunes": 33,
-   "vectors": 0,
+   "vectors": 227,
    "targets": 32,
    "threatened_targets": 2
   },
   "40-38-306": {
    "tier": "estimated",
    "dunes": 67,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 53,
    "threatened_targets": 0
   },
   "40-38-307": {
    "tier": "estimated",
    "dunes": 69,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-38-308": {
    "tier": "estimated",
    "dunes": 49,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 11,
    "threatened_targets": 0
   },
   "40-38-309": {
    "tier": "estimated",
    "dunes": 54,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 54,
    "threatened_targets": 0
   },
   "40-38-310": {
    "tier": "estimated",
    "dunes": 50,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 11,
    "threatened_targets": 0
   },
   "40-38-311": {
    "tier": "estimated",
    "dunes": 53,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-38-312": {
    "tier": "estimated",
    "dunes": 18,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-38-313": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-38-314": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-38-315": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 61,
    "threatened_targets": 0
   },
   "40-38-316": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 122,
    "threatened_targets": 0
   },
   "40-38-317": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 292,
    "targets": 508,
    "threatened_targets": 2
   },
   "40-38-318": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 293,
    "targets": 296,
    "threatened_targets": 0
   },
   "40-38-319": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 321,
    "targets": 71,
    "threatened_targets": 0
   },
   "40-38-320": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 43,
    "threatened_targets": 0
   },
   "40-38-321": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 319,
    "targets": 109,
    "threatened_targets": 0
   },
   "40-38-322": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 317,
    "targets": 654,
    "threatened_targets": 2
   },
   "40-38-323": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 317,
    "targets": 296,
    "threatened_targets": 0
   },
   "40-38-324": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 195,
    "targets": 23,
    "threatened_targets": 0
   },
   "40-39-306": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 87,
    "targets": 37,
    "threatened_targets": 1
   },
   "40-39-307": {
    "tier": "estimated",
    "dunes": 25,
-   "vectors": 0,
+   "vectors": 251,
    "targets": 55,
    "threatened_targets": 0
   },
@@ -5540,161 +5540,161 @@
   "40-39-309": {
    "tier": "estimated",
    "dunes": 63,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 76,
    "threatened_targets": 0
   },
   "40-39-310": {
    "tier": "estimated",
    "dunes": 53,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 19,
    "threatened_targets": 0
   },
   "40-39-311": {
    "tier": "estimated",
    "dunes": 57,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-39-312": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-39-313": {
    "tier": "estimated",
    "dunes": 15,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "40-39-314": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 582,
    "threatened_targets": 9
   },
   "40-39-315": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 277,
    "threatened_targets": 1
   },
   "40-39-316": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 100,
    "threatened_targets": 0
   },
   "40-39-317": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 289,
    "targets": 314,
    "threatened_targets": 0
   },
   "40-39-318": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 274,
    "targets": 706,
    "threatened_targets": 3
   },
   "40-39-319": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 421,
    "threatened_targets": 5
   },
   "40-39-320": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 70,
    "threatened_targets": 0
   },
   "40-39-321": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 213,
    "threatened_targets": 1
   },
   "40-39-322": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 291,
    "targets": 668,
    "threatened_targets": 1
   },
   "40-39-323": {
    "tier": "estimated",
    "dunes": 18,
-   "vectors": 0,
+   "vectors": 311,
    "targets": 392,
    "threatened_targets": 2
   },
   "40-39-324": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 120,
    "targets": 52,
    "threatened_targets": 0
   },
   "40-40-308": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 140,
    "targets": 1110,
    "threatened_targets": 22
   },
   "40-40-309": {
    "tier": "estimated",
    "dunes": 40,
-   "vectors": 0,
+   "vectors": 295,
    "targets": 383,
    "threatened_targets": 7
   },
   "40-40-310": {
    "tier": "estimated",
    "dunes": 50,
-   "vectors": 0,
+   "vectors": 320,
    "targets": 245,
    "threatened_targets": 1
   },
   "40-40-311": {
    "tier": "estimated",
    "dunes": 33,
-   "vectors": 0,
+   "vectors": 318,
    "targets": 207,
    "threatened_targets": 0
   },
   "40-40-312": {
    "tier": "estimated",
    "dunes": 44,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 10,
    "threatened_targets": 0
   },
   "40-40-313": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 306,
    "targets": 523,
    "threatened_targets": 2
   },
   "40-40-314": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 311,
    "targets": 725,
    "threatened_targets": 4
   },
@@ -5708,98 +5708,98 @@
   "40-40-316": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 319,
    "targets": 333,
    "threatened_targets": 1
   },
   "40-40-317": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 298,
    "targets": 281,
    "threatened_targets": 0
   },
   "40-40-318": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 280,
    "targets": 621,
    "threatened_targets": 0
   },
   "40-40-319": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 319,
    "targets": 535,
    "threatened_targets": 3
   },
   "40-40-320": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 0,
+   "vectors": 316,
    "targets": 215,
    "threatened_targets": 1
   },
   "40-40-321": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 321,
    "targets": 133,
    "threatened_targets": 0
   },
   "40-40-322": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 314,
    "targets": 205,
    "threatened_targets": 2
   },
   "40-40-323": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 308,
    "targets": 469,
    "threatened_targets": 0
   },
   "40-40-324": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 150,
    "targets": 123,
    "threatened_targets": 0
   },
   "40-41-310": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 204,
    "targets": 660,
    "threatened_targets": 1
   },
   "40-41-311": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 304,
    "targets": 840,
    "threatened_targets": 2
   },
   "40-41-312": {
    "tier": "estimated",
    "dunes": 22,
-   "vectors": 0,
+   "vectors": 292,
    "targets": 123,
    "threatened_targets": 1
   },
   "40-41-313": {
    "tier": "estimated",
    "dunes": 16,
-   "vectors": 0,
+   "vectors": 224,
    "targets": 924,
    "threatened_targets": 4
   },
   "40-41-314": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 164,
    "targets": 365,
    "threatened_targets": 3
   },
@@ -5813,231 +5813,231 @@
   "40-41-316": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 645,
    "threatened_targets": 3
   },
   "40-41-317": {
    "tier": "estimated",
    "dunes": 17,
-   "vectors": 0,
+   "vectors": 267,
    "targets": 838,
    "threatened_targets": 10
   },
   "40-41-318": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 262,
    "targets": 1560,
    "threatened_targets": 0
   },
   "40-41-319": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 307,
    "targets": 588,
    "threatened_targets": 2
   },
   "40-41-320": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 167,
    "threatened_targets": 0
   },
   "40-41-321": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 26,
    "threatened_targets": 0
   },
   "40-41-322": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 272,
    "targets": 316,
    "threatened_targets": 0
   },
   "40-41-324": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 200,
    "targets": 113,
    "threatened_targets": 3
   },
   "40-42-311": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 37,
    "targets": 307,
    "threatened_targets": 1
   },
   "40-42-316": {
    "tier": "estimated",
    "dunes": 14,
-   "vectors": 0,
+   "vectors": 266,
    "targets": 947,
    "threatened_targets": 13
   },
   "40-42-317": {
    "tier": "estimated",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 285,
    "targets": 757,
    "threatened_targets": 4
   },
   "40-42-318": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 194,
    "targets": 5841,
    "threatened_targets": 0
   },
   "40-42-319": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 267,
    "targets": 2389,
    "threatened_targets": 1
   },
   "40-42-320": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 95,
    "threatened_targets": 1
   },
   "40-42-321": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 323,
    "targets": 101,
    "threatened_targets": 1
   },
   "40-42-322": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 298,
    "targets": 338,
    "threatened_targets": 3
   },
   "40-42-324": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 310,
    "targets": 172,
    "threatened_targets": 0
   },
   "40-42-325": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 74,
    "targets": 310,
    "threatened_targets": 1
   },
   "40-43-316": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 150,
    "targets": 484,
    "threatened_targets": 11
   },
   "40-43-317": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 229,
    "targets": 2674,
    "threatened_targets": 3
   },
   "40-43-318": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 99,
    "targets": 11474,
    "threatened_targets": 2
   },
   "40-43-319": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 232,
    "targets": 8153,
    "threatened_targets": 6
   },
   "40-43-321": {
    "tier": "estimated",
    "dunes": 10,
-   "vectors": 0,
+   "vectors": 317,
    "targets": 371,
    "threatened_targets": 7
   },
   "40-43-322": {
    "tier": "estimated",
    "dunes": 8,
-   "vectors": 0,
+   "vectors": 316,
    "targets": 355,
    "threatened_targets": 2
   },
   "40-43-323": {
    "tier": "estimated",
    "dunes": 11,
-   "vectors": 0,
+   "vectors": 309,
    "targets": 492,
    "threatened_targets": 1
   },
   "40-43-324": {
    "tier": "estimated",
    "dunes": 5,
-   "vectors": 0,
+   "vectors": 313,
    "targets": 793,
    "threatened_targets": 0
   },
   "40-43-325": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 234,
    "targets": 108,
    "threatened_targets": 0
   },
   "40-44-316": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 83,
    "targets": 239,
    "threatened_targets": 10
   },
   "40-44-317": {
    "tier": "estimated",
    "dunes": 38,
-   "vectors": 0,
+   "vectors": 269,
    "targets": 1626,
    "threatened_targets": 18
   },
   "40-44-319": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 80,
    "targets": 11596,
    "threatened_targets": 0
   },
   "40-44-321": {
    "tier": "estimated",
    "dunes": 19,
-   "vectors": 0,
+   "vectors": 306,
    "targets": 1015,
    "threatened_targets": 11
   },
   "40-44-322": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 268,
    "targets": 502,
    "threatened_targets": 4
   },
   "40-44-323": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 187,
    "targets": 709,
    "threatened_targets": 1
   },
@@ -6051,28 +6051,28 @@
   "40-44-326": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 40,
    "targets": 33,
    "threatened_targets": 0
   },
   "40-45-316": {
    "tier": "estimated",
    "dunes": 1,
-   "vectors": 0,
+   "vectors": 181,
    "targets": 1056,
    "threatened_targets": 0
   },
   "40-45-317": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 259,
    "targets": 2728,
    "threatened_targets": 0
   },
   "40-45-320": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 70,
    "targets": 1207,
    "threatened_targets": 6
   },
@@ -6093,21 +6093,21 @@
   "40-45-326": {
    "tier": "estimated",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 46,
    "targets": 167,
    "threatened_targets": 7
   },
   "40-46-316": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 94,
    "targets": 65,
    "threatened_targets": 0
   },
   "40-46-318": {
    "tier": "estimated",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 280,
    "targets": 910,
    "threatened_targets": 1
   }

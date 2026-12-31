@@ -66,7 +66,6 @@
   "The reach uses the measured one-sigma error of each window (no widening factor: no block has an accuracy record that states one).",
   "The image check kept 21 of 87 candidate outlines (Landsat 7 scene of 2000-12-04, sun at 39.2 degrees, 0.0 % of the block under cloud). At the three sites 11 to 20 % passed. A candidate that fails is not drawn; failing is not proof that no dune is there, and the share kept differs between blocks with the sun and the cloud of the scene.",
   "The roads and built areas marked as reached are reached by the measured moving sand of the block's whole desert ground, not only by the dunes outlined here.",
-  "The alignment from the region did not pass its test: 11 of 14 comparisons at block borders agreed and 12 were needed.",
   "In a blind test against later images, the stated range held on average for 84 % of the dune windows checked (78 to 90; 16 blocks). The alignment from the region did not pass its test: 11 of 14 comparisons at block borders agreed and 12 were needed."
  ],
  "not_made": [

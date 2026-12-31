@@ -4,9 +4,9 @@
  "cap": "2026-12-05",
  "tier": "estimated",
  "tier_label": "Estimated, not measured",
- "accuracy": "When measured blocks were left out and estimated from others, the estimate was typically off by 0.26 m per year (0.55 for 80 % of them; 76 blocks). The range also allows for change over five years.",
+ "accuracy": "When measured blocks were left out and estimated from others, the estimate was typically off by 0.49 m per year (1.05 for 80 % of them; 124 blocks). The range also allows for change over five years.",
  "flags": [],
- "basis": "estimated by the 'neighbours' method (C1) from 76 measured blocks; not a measurement; range allows for the estimate's error and for change over five years",
+ "basis": "estimated by the 'neighbours' method (C1) from 124 measured blocks; not a measurement; range allows for the estimate's error and for change over five years",
  "bbox": {
   "west": 53.92841,
   "south": 23.972005,
@@ -31,7 +31,7 @@
    24.049373
   ]
  ],
- "lead": "Estimate: sand here is estimated to move about 0.4 m a year (0.0 to 1.1) toward the south-east (from neighbouring measured blocks); of the block's 30 targets (road segments, farms and built areas), 1 is reached by the sand by 2050 and 1 by 2100 if the estimated motion goes on.",
+ "lead": "Estimate: sand here is estimated to barely move: under 0.05 m a year (from neighbouring measured blocks); of the block's 30 targets (road segments, farms and built areas), 1 is reached by the sand by 2050 and 1 by 2100 if the estimated motion goes on.",
  "counts": {
   "dunes": 3,
   "dunes_moving": 0,
@@ -40,7 +40,7 @@
   "threatened_targets": 1,
   "detected_windows": 0,
   "lone_detections_left_out": 0,
-  "estimate_arrows": 322,
+  "estimate_arrows": 0,
   "reached_with_caution": 0
  },
  "horizon_year": 2100,
@@ -64,7 +64,7 @@
   "The arrows of this block are not measurements: each one repeats the block's single estimate, drawn where the ground is desert sand.",
   "The image check kept 3 of 58 candidate outlines (Landsat 7 scene of 2000-02-04, sun at 40.5 degrees, 0.4 % of the block under cloud). At the three sites 11 to 20 % passed. A candidate that fails is not drawn; failing is not proof that no dune is there, and the share kept differs between blocks with the sun and the cloud of the scene.",
   "The roads and built areas marked as reached are reached by the outlined dunes only; sand outside an outline is not counted in this block.",
-  "When measured blocks were left out and estimated from others, the estimate was typically off by 0.26 m per year (0.55 for 80 % of them; 76 blocks). The range also allows for change over five years."
+  "When measured blocks were left out and estimated from others, the estimate was typically off by 0.49 m per year (1.05 for 80 % of them; 124 blocks). The range also allows for change over five years."
  ],
  "not_made": [
   "The dune shapes are approximate (cut from a 2000 elevation model at 30 m and kept only where a satellite image of 2000 agrees); they are shown on request, not by default.",
@@ -81,16 +81,16 @@
   "No height model: a dune with no window of its own has no speed."
  ],
  "vectors_thinned": false,
- "vectors_written": 322,
+ "vectors_written": 0,
  "last_image": null,
  "estimate": {
-  "vE_myr": 0.183757,
-  "vN_myr": -0.359379,
-  "speed_myr": 0.403633,
+  "vE_myr": -0.005819,
+  "vN_myr": 0.013815,
+  "speed_myr": 0.014991,
   "speed_lo_myr": 0.0,
-  "speed_hi_myr": 1.109868,
-  "bearing_deg": 152.918504,
-  "sigma_myr": 0.551056,
+  "speed_hi_myr": 0.985764,
+  "bearing_deg": 337.159523,
+  "sigma_myr": 0.75747,
   "slow_case_arrives": false,
   "t0": 2026.926027
  },
@@ -99,10 +99,10 @@
  "h_min_m": 2.51,
  "outline_simplify_m": 15.0,
  "class_cuts_myr": [
-  1.35,
-  2.4
+  1.5,
+  2.45
  ],
- "class_cuts_from": "medians of the class_cuts_myr of the 76 step-1 blocks",
+ "class_cuts_from": "medians of the class_cuts_myr of the 122 step-1 blocks",
  "desert_ground_from": "the block list's WorldCover v200 overview (class 60), no vegetation or OSM layer",
  "free_sand_from": "the 30 m elevation-grid pixels inside the written outlines (G21)",
  "free_sand_grid_m": 30.0,

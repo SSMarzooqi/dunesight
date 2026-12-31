@@ -4,7 +4,7 @@
  "cap": "2026-12-05",
  "tier": "measured",
  "tier_label": "Measured",
- "accuracy": "In tests against later images, the stated range held on average for 81 % of the dune windows checked (26 blocks).",
+ "accuracy": "In a blind test against later images, the stated range held on average for 68 % of the dune windows checked (62 to 75; 16 blocks). That is fewer than intended: the range is too narrow.",
  "flags": [],
  "basis": "measured: median over 2250 valid dune windows of its combined November and May tables, its own alignment, mode flat; range from the stated systematic term 0.0739 m per year and the shared term",
  "bbox": {
@@ -63,7 +63,7 @@
   "The reach uses the measured one-sigma error of each window (no widening factor: no block has an accuracy record that states one).",
   "The image check kept 7 of 42 candidate outlines (Landsat 7 scene of 2000-11-27, sun at 39.3 degrees, 0.0 % of the block under cloud). At the three sites 11 to 20 % passed. A candidate that fails is not drawn; failing is not proof that no dune is there, and the share kept differs between blocks with the sun and the cloud of the scene.",
   "The roads and built areas marked as reached are reached by the measured moving sand of the block's whole desert ground, not only by the dunes outlined here.",
-  "In tests against later images, the stated range held on average for 81 % of the dune windows checked (26 blocks)."
+  "In a blind test against later images, the stated range held on average for 68 % of the dune windows checked (62 to 75; 16 blocks). That is fewer than intended: the range is too narrow."
  ],
  "not_made": [
   "The dune shapes are approximate (cut from a 2000 elevation model at 30 m and kept only where a satellite image of 2000 agrees); they are shown on request, not by default.",

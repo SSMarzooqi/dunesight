@@ -8,7 +8,7 @@
  "flags": [
   "not checked"
  ],
- "basis": "measured: median over 125 valid dune windows of its combined November and May tables, its own alignment, mode flat; range from the stated systematic term 0.0739 m per year and the shared term",
+ "basis": "measured: median over 126 valid dune windows of its combined November and May tables, its own alignment, mode flat; range from the stated systematic term 0.0739 m per year and the shared term",
  "bbox": {
   "west": 54.389865,
   "south": 24.282646,
@@ -33,11 +33,11 @@
    24.358435
   ]
  ],
- "lead": "Sand here moves about 0.1 m a year (0.0 to 0.8) toward the south; of the block's 1841 targets (road segments, farms and built areas), 0 are reached by the sand by 2050 and 0 by 2100 if the measured motion goes on.",
+ "lead": "Sand here moves about 0.2 m a year (0.0 to 0.8) toward the south; of the block's 1841 targets (road segments, farms and built areas), 0 are reached by the sand by 2050 and 0 by 2100 if the measured motion goes on.",
  "counts": {
   "dunes": 0,
   "dunes_moving": 0,
-  "windows": 125,
+  "windows": 126,
   "targets": 1841,
   "threatened_targets": 0,
   "detected_windows": 9,
@@ -52,7 +52,7 @@
   "scene_date": "2000-09-08",
   "candidates": 0,
   "kept": 0,
-  "threshold": 0.3758,
+  "threshold": 0.3731,
   "sun_elevation": 59.5,
   "cloud_pct": 0.2,
   "cloud_fallback": false
@@ -83,14 +83,14 @@
  "vectors_written": 9,
  "last_image": "2026-11-13",
  "dem_noise_m": 0.8,
- "dem_noise_from": "flat ground of the block (16373 px of 30 m)",
+ "dem_noise_from": "flat ground of the block (16546 px of 30 m)",
  "h_min_m": 2.41,
  "class_cuts_myr": [
   0.75,
-  1.35
+  1.3
  ],
- "free_sand_px_10m": 102749,
- "source_px_10m": 474,
+ "free_sand_px_10m": 104252,
+ "source_px_10m": 497,
  "osm_timestamp": "2026-12-30T18:59:50Z",
  "osm_query": "[out:json][timeout:180];( way[\"highway\"](24.271606563945618,54.05399215008097,24.901862935908724,54.89261989638622); nwr[\"building\"](24.271606563945618,54.05399215008097,24.901862935908724,54.89261989638622); nwr[\"landuse\"](24.271606563945618,54.05399215008097,24.901862935908724,54.89261989638622); ); out tags geom;"
 }

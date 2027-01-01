@@ -8,7 +8,7 @@
  "flags": [
   "not checked"
  ],
- "basis": "measured: median over 117 valid dune windows of its combined November and May tables, its own alignment, mode flat; range from the stated systematic term 0.0739 m per year and the shared term",
+ "basis": "measured: median over 198 valid dune windows of its combined November and May tables, its own alignment, mode flat; range from the stated systematic term 0.0739 m per year and the shared term",
  "bbox": {
   "west": 54.629535,
   "south": 24.741511,
@@ -33,16 +33,16 @@
    24.817309
   ]
  ],
- "lead": "Sand here barely moves: under 0.05 m a year; of the block's 1085 targets (road segments, farms and built areas), 2 are reached by the sand by 2050 and 2 by 2100 if the measured motion goes on.",
+ "lead": "Sand here barely moves: under 0.05 m a year; of the block's 1085 targets (road segments, farms and built areas), 0 are reached by the sand by 2050 and 0 by 2100 if the measured motion goes on.",
  "counts": {
   "dunes": 1,
   "dunes_moving": 0,
-  "windows": 117,
+  "windows": 198,
   "targets": 1085,
-  "threatened_targets": 2,
-  "detected_windows": 6,
+  "threatened_targets": 0,
+  "detected_windows": 4,
   "estimate_arrows": 0,
-  "lone_detections_left_out": 2,
+  "lone_detections_left_out": 4,
   "reached_with_caution": 0
  },
  "horizon_year": 2100,
@@ -50,9 +50,9 @@
   "status": "run",
   "scene": "LE07_L1TP_160043_20000908_20200917_02_T1",
   "scene_date": "2000-09-08",
-  "candidates": 14,
+  "candidates": 17,
   "kept": 1,
-  "threshold": 0.458,
+  "threshold": 0.4606,
   "sun_elevation": 59.5,
   "cloud_pct": 0.0,
   "cloud_fallback": false
@@ -63,7 +63,7 @@
   "The years a target is reached come from carrying the measured motion forward and have not been tested for blocks (the sites' accuracy record tests them at the three sites only).",
   "Measured: the window velocities of the block's reported combined table (Sentinel-2, 480 m windows every 120 m). Made from them: each dune's speed (the median over the windows within 120 m of its outline), its class and the reach of the sand onto roads and built areas. A dune with no window of its own has no speed.",
   "The reach uses the measured one-sigma error of each window (no widening factor: no block has an accuracy record that states one).",
-  "The image check kept 1 of 14 candidate outlines (Landsat 7 scene of 2000-09-08, sun at 59.5 degrees, 0.0 % of the block under cloud). At the three sites 11 to 20 % passed. A candidate that fails is not drawn; failing is not proof that no dune is there, and the share kept differs between blocks with the sun and the cloud of the scene.",
+  "The image check kept 1 of 17 candidate outlines (Landsat 7 scene of 2000-09-08, sun at 59.5 degrees, 0.0 % of the block under cloud). At the three sites 11 to 20 % passed. A candidate that fails is not drawn; failing is not proof that no dune is there, and the share kept differs between blocks with the sun and the cloud of the scene.",
   "The roads and built areas marked as reached are reached by the measured moving sand of the block's whole desert ground, not only by the dunes outlined here.",
   "In a blind test against later images, the stated range held on average for 68 % of the dune windows checked (62 to 75; 16 blocks). That is fewer than intended: the range is too narrow."
  ],
@@ -80,17 +80,17 @@
   "No height model: a dune with no window of its own has no speed."
  ],
  "vectors_thinned": false,
- "vectors_written": 6,
+ "vectors_written": 4,
  "last_image": "2026-11-13",
- "dem_noise_m": 1.64,
- "dem_noise_from": "flat ground of the block (15961 px of 30 m)",
- "h_min_m": 4.92,
+ "dem_noise_m": 1.7,
+ "dem_noise_from": "flat ground of the block (21061 px of 30 m)",
+ "h_min_m": 5.11,
  "class_cuts_myr": [
-  0.30000000000000004,
-  0.4
+  0.5,
+  0.55
  ],
- "free_sand_px_10m": 72313,
- "source_px_10m": 1348,
+ "free_sand_px_10m": 95790,
+ "source_px_10m": 0,
  "osm_timestamp": "2026-12-30T18:59:50Z",
  "osm_query": "[out:json][timeout:180];( way[\"highway\"](24.271606563945618,54.05399215008097,24.901862935908724,54.89261989638622); nwr[\"building\"](24.271606563945618,54.05399215008097,24.901862935908724,54.89261989638622); nwr[\"landuse\"](24.271606563945618,54.05399215008097,24.901862935908724,54.89261989638622); ); out tags geom;"
 }

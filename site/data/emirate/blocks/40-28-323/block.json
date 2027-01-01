@@ -9,7 +9,7 @@
   "alignment taken from the region",
   "one season"
  ],
- "basis": "measured: median over 21 valid dune windows of its may table (one season), the pass regional (alignment taken from the region); range from the stated systematic term 0.0755 m per year and the shared term",
+ "basis": "measured: median over 24 valid dune windows of its may table (one season), the pass regional (alignment taken from the region); range from the stated systematic term 0.0755 m per year and the shared term",
  "bbox": {
   "west": 54.38517,
   "south": 24.51001,
@@ -38,7 +38,7 @@
  "counts": {
   "dunes": 0,
   "dunes_moving": 0,
-  "windows": 21,
+  "windows": 24,
   "targets": 3366,
   "threatened_targets": 0,
   "detected_windows": 0,
@@ -51,9 +51,9 @@
   "status": "run",
   "scene": "LE07_L1TP_161043_20001001_20200918_02_T1",
   "scene_date": "2000-10-01",
-  "candidates": 2,
+  "candidates": 3,
   "kept": 0,
-  "threshold": 0.4215,
+  "threshold": 0.4148,
   "sun_elevation": 54.3,
   "cloud_pct": 0.0,
   "cloud_fallback": false
@@ -64,7 +64,7 @@
   "The years a target is reached come from carrying the measured motion forward and have not been tested for blocks (the sites' accuracy record tests them at the three sites only).",
   "Measured: the window velocities of the block's reported combined table (Sentinel-2, 480 m windows every 120 m). Made from them: each dune's speed (the median over the windows within 120 m of its outline), its class and the reach of the sand onto roads and built areas. A dune with no window of its own has no speed.",
   "The reach uses the measured one-sigma error of each window (no widening factor: no block has an accuracy record that states one).",
-  "The image check kept 0 of 2 candidate outlines (Landsat 7 scene of 2000-10-01, sun at 54.3 degrees, 0.0 % of the block under cloud). At the three sites 11 to 20 % passed. A candidate that fails is not drawn; failing is not proof that no dune is there, and the share kept differs between blocks with the sun and the cloud of the scene.",
+  "The image check kept 0 of 3 candidate outlines (Landsat 7 scene of 2000-10-01, sun at 54.3 degrees, 0.0 % of the block under cloud). At the three sites 11 to 20 % passed. A candidate that fails is not drawn; failing is not proof that no dune is there, and the share kept differs between blocks with the sun and the cloud of the scene.",
   "The roads and built areas marked as reached are reached by the measured moving sand of the block's whole desert ground, not only by the dunes outlined here.",
   "In a blind test against later images, the stated range held on average for 84 % of the dune windows checked (78 to 90; 16 blocks). The alignment from the region did not pass its test: 11 of 14 comparisons at block borders agreed and 12 were needed."
  ],
@@ -83,11 +83,11 @@
  "vectors_thinned": false,
  "vectors_written": 0,
  "last_image": "2026-05-22",
- "dem_noise_m": 1.37,
- "dem_noise_from": "flat ground of the block (6689 px of 30 m)",
- "h_min_m": 4.1,
+ "dem_noise_m": 1.41,
+ "dem_noise_from": "flat ground of the block (10153 px of 30 m)",
+ "h_min_m": 4.24,
  "class_cuts_myr": null,
- "free_sand_px_10m": 34774,
+ "free_sand_px_10m": 51700,
  "source_px_10m": 0,
  "osm_timestamp": "2026-12-30T18:59:50Z",
  "osm_query": "[out:json][timeout:180];( way[\"highway\"](24.271606563945618,54.05399215008097,24.901862935908724,54.89261989638622); nwr[\"building\"](24.271606563945618,54.05399215008097,24.901862935908724,54.89261989638622); nwr[\"landuse\"](24.271606563945618,54.05399215008097,24.901862935908724,54.89261989638622); ); out tags geom;"

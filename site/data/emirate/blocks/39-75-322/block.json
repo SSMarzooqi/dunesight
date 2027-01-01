@@ -8,7 +8,7 @@
  "flags": [
   "not checked"
  ],
- "basis": "measured: median over 918 valid dune windows of its combined November and May tables, its own alignment, mode flat; range from the stated systematic term 0.0739 m per year and the shared term",
+ "basis": "measured: median over 938 valid dune windows of its combined November and May tables, its own alignment, mode flat; range from the stated systematic term 0.0739 m per year and the shared term",
  "bbox": {
   "west": 52.282572,
   "south": 24.450615,
@@ -37,7 +37,7 @@
  "counts": {
   "dunes": 3,
   "dunes_moving": 0,
-  "windows": 918,
+  "windows": 938,
   "targets": 743,
   "threatened_targets": 0,
   "detected_windows": 0,
@@ -52,7 +52,7 @@
   "scene_date": "2000-01-26",
   "candidates": 16,
   "kept": 3,
-  "threshold": 0.419,
+  "threshold": 0.4195,
   "sun_elevation": 38.7,
   "cloud_pct": 0.3,
   "cloud_fallback": false
@@ -82,11 +82,11 @@
  "vectors_thinned": false,
  "vectors_written": 0,
  "last_image": "2026-11-16",
- "dem_noise_m": 0.98,
- "dem_noise_from": "flat ground of the block (5191 px of 30 m)",
- "h_min_m": 2.95,
+ "dem_noise_m": 0.96,
+ "dem_noise_from": "flat ground of the block (5690 px of 30 m)",
+ "h_min_m": 2.88,
  "class_cuts_myr": null,
- "free_sand_px_10m": 180360,
+ "free_sand_px_10m": 184081,
  "source_px_10m": 0,
  "osm_timestamp": "2026-12-30T18:59:50Z",
  "osm_query": "[out:json][timeout:180];( way[\"highway\"](24.290590375915396,52.27757236245112,24.532187513067342,52.700803304014464); nwr[\"building\"](24.290590375915396,52.27757236245112,24.532187513067342,52.700803304014464); nwr[\"landuse\"](24.290590375915396,52.27757236245112,24.532187513067342,52.700803304014464); ); out tags geom;"

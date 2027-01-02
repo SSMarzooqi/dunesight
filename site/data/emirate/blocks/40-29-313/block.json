@@ -4,9 +4,9 @@
  "cap": "2026-12-05",
  "tier": "estimated",
  "tier_label": "Estimated, not measured",
- "accuracy": "When measured blocks were left out and estimated from others, the estimate was typically off by 0.30 m per year (0.84 for 80 % of them; 364 blocks). The range also allows for change over five years.",
+ "accuracy": "When measured blocks were left out and estimated from others, the estimate was typically off by 0.32 m per year (0.79 for 80 % of them; 443 blocks). The range also allows for change over five years.",
  "flags": [],
- "basis": "estimated by the 'neighbours' method (C1) from 364 measured blocks; not a measurement; range allows for the estimate's error and for change over five years",
+ "basis": "estimated by the 'neighbours' method (C1) from 443 measured blocks; not a measurement; range allows for the estimate's error and for change over five years",
  "bbox": {
   "west": 54.482993,
   "south": 23.753462,
@@ -31,7 +31,7 @@
    23.829262
   ]
  ],
- "lead": "Estimate: sand here is estimated to move about 1.7 m a year (0.8 to 2.5) toward the south-east (from neighbouring measured blocks); of the block's 20 targets (road segments, farms and built areas), 1 is reached by the sand by 2050 and 1 by 2100 if the estimated motion goes on.",
+ "lead": "Estimate: sand here is estimated to move about 1.7 m a year (0.9 to 2.5) toward the south-east (from neighbouring measured blocks); of the block's 20 targets (road segments, farms and built areas), 1 is reached by the sand by 2050 and 1 by 2100 if the estimated motion goes on.",
  "counts": {
   "dunes": 13,
   "dunes_moving": 0,
@@ -64,7 +64,7 @@
   "The arrows of this block are not measurements: each one repeats the block's single estimate, drawn where the ground is desert sand.",
   "The image check kept 13 of 128 candidate outlines (Landsat 7 scene of 2000-11-27, sun at 40.5 degrees, 0.0 % of the block under cloud). At the three sites 11 to 20 % passed. A candidate that fails is not drawn; failing is not proof that no dune is there, and the share kept differs between blocks with the sun and the cloud of the scene.",
   "The roads and built areas marked as reached are reached by the outlined dunes only; sand outside an outline is not counted in this block.",
-  "When measured blocks were left out and estimated from others, the estimate was typically off by 0.30 m per year (0.84 for 80 % of them; 364 blocks). The range also allows for change over five years."
+  "When measured blocks were left out and estimated from others, the estimate was typically off by 0.32 m per year (0.79 for 80 % of them; 443 blocks). The range also allows for change over five years."
  ],
  "not_made": [
   "The dune shapes are approximate (cut from a 2000 elevation model at 30 m and kept only where a satellite image of 2000 agrees); they are shown on request, not by default.",
@@ -84,13 +84,13 @@
  "vectors_written": 324,
  "last_image": null,
  "estimate": {
-  "vE_myr": 1.120048,
-  "vN_myr": -1.25585,
-  "speed_myr": 1.682756,
-  "speed_lo_myr": 0.842961,
-  "speed_hi_myr": 2.522551,
-  "bearing_deg": 138.271373,
-  "sigma_myr": 0.655271,
+  "vE_myr": 1.127734,
+  "vN_myr": -1.282172,
+  "speed_myr": 1.707556,
+  "speed_lo_myr": 0.934425,
+  "speed_hi_myr": 2.480688,
+  "bearing_deg": 138.666785,
+  "sigma_myr": 0.603255,
   "slow_case_arrives": true,
   "t0": 2026.926027
  },
@@ -99,10 +99,10 @@
  "h_min_m": 6.12,
  "outline_simplify_m": 15.0,
  "class_cuts_myr": [
-  1.25,
-  2.1
+  1.27,
+  2.17
  ],
- "class_cuts_from": "medians of the class_cuts_myr of the 334 step-1 blocks",
+ "class_cuts_from": "medians of the class_cuts_myr of the 408 step-1 blocks",
  "desert_ground_from": "the block list's WorldCover v200 overview (class 60), no vegetation or OSM layer",
  "free_sand_from": "the 30 m elevation-grid pixels inside the written outlines (G21)",
  "free_sand_grid_m": 30.0,

@@ -11,7 +11,7 @@
   "The dunes are real outlines from the 2000 elevation model (NASADEM, February 2000); their motion and the years a target is reached are an estimate from neighbouring measured blocks, not a measurement.",
   "Tier measured (Measured): In a blind test against later images, the stated range held on average for 68 % of the dune windows checked (62 to 75; 16 blocks). That is fewer than intended: the range is too narrow.",
   "Tier regional (Measured, alignment borrowed from the region (did not pass its test)): In a blind test against later images, the stated range held on average for 84 % of the dune windows checked (78 to 90; 16 blocks). The alignment from the region did not pass its test: 11 of 14 comparisons at block borders agreed and 12 were needed.",
-  "Tier estimated (Estimated, not measured): When measured blocks were left out and estimated from others, the estimate was typically off by 0.32 m per year (0.79 for 80 % of them; 443 blocks). The range also allows for change over five years."
+  "Tier estimated (Estimated, not measured): When measured blocks were left out and estimated from others, the estimate was typically off by 0.32 m per year (0.79 for 80 % of them; 523 blocks). The range also allows for change over five years."
  ],
  "blocks": {
   "39-66-317": {
@@ -164,7 +164,7 @@
   "39-71-311": {
    "tier": "estimated",
    "dunes": 2,
-   "vectors": 0,
+   "vectors": 163,
    "targets": 21,
    "threatened_targets": 0
   },
@@ -199,14 +199,14 @@
   "39-72-310": {
    "tier": "estimated",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 232,
    "targets": 20,
    "threatened_targets": 0
   },
   "39-72-311": {
    "tier": "estimated",
    "dunes": 4,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
@@ -239,11 +239,11 @@
    "threatened_targets": 0
   },
   "39-73-308": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 1,
-   "vectors": 69,
+   "vectors": 118,
    "targets": 29,
-   "threatened_targets": 0
+   "threatened_targets": 5
   },
   "39-73-309": {
    "tier": "estimated",
@@ -255,14 +255,14 @@
   "39-73-310": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
   "39-73-311": {
    "tier": "estimated",
    "dunes": 7,
-   "vectors": 0,
+   "vectors": 324,
    "targets": 0,
    "threatened_targets": 0
   },
@@ -428,9 +428,9 @@
    "threatened_targets": 0
   },
   "39-75-316": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 6,
    "targets": 34,
    "threatened_targets": 0
   },
@@ -505,9 +505,9 @@
    "threatened_targets": 1
   },
   "39-76-313": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 4,
-   "vectors": 324,
+   "vectors": 24,
    "targets": 34,
    "threatened_targets": 0
   },
@@ -589,11 +589,11 @@
    "threatened_targets": 0
   },
   "39-77-311": {
-   "tier": "estimated",
-   "dunes": 4,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 3,
+   "vectors": 1440,
    "targets": 39,
-   "threatened_targets": 0
+   "threatened_targets": 8
   },
   "39-77-312": {
    "tier": "measured",
@@ -612,7 +612,7 @@
   "39-77-314": {
    "tier": "estimated",
    "dunes": 12,
-   "vectors": 324,
+   "vectors": 0,
    "targets": 19,
    "threatened_targets": 0
   },
@@ -621,7 +621,7 @@
    "dunes": 22,
    "vectors": 0,
    "targets": 20,
-   "threatened_targets": 0
+   "threatened_targets": 1
   },
   "39-77-316": {
    "tier": "measured",
@@ -722,25 +722,25 @@
    "threatened_targets": 12
   },
   "39-78-314": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 10,
-   "vectors": 324,
+   "vectors": 228,
    "targets": 38,
-   "threatened_targets": 1
+   "threatened_targets": 6
   },
   "39-78-315": {
    "tier": "estimated",
    "dunes": 17,
    "vectors": 0,
    "targets": 19,
-   "threatened_targets": 2
+   "threatened_targets": 4
   },
   "39-78-316": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 13,
-   "vectors": 0,
+   "vectors": 5,
    "targets": 49,
-   "threatened_targets": 1
+   "threatened_targets": 0
   },
   "39-78-317": {
    "tier": "measured",
@@ -834,11 +834,11 @@
    "threatened_targets": 0
   },
   "39-79-311": {
-   "tier": "estimated",
-   "dunes": 11,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 7,
+   "vectors": 1011,
    "targets": 36,
-   "threatened_targets": 9
+   "threatened_targets": 33
   },
   "39-79-312": {
    "tier": "regional",
@@ -1086,11 +1086,11 @@
    "threatened_targets": 0
   },
   "39-81-312": {
-   "tier": "estimated",
+   "tier": "regional",
    "dunes": 1,
-   "vectors": 324,
+   "vectors": 664,
    "targets": 44,
-   "threatened_targets": 0
+   "threatened_targets": 26
   },
   "39-81-313": {
    "tier": "measured",
@@ -1128,11 +1128,11 @@
    "threatened_targets": 0
   },
   "39-82-301": {
-   "tier": "estimated",
+   "tier": "regional",
    "dunes": 3,
-   "vectors": 103,
+   "vectors": 754,
    "targets": 35,
-   "threatened_targets": 2
+   "threatened_targets": 20
   },
   "39-82-302": {
    "tier": "estimated",
@@ -1345,11 +1345,11 @@
    "threatened_targets": 0
   },
   "39-83-315": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 9,
-   "vectors": 0,
+   "vectors": 394,
    "targets": 37,
-   "threatened_targets": 0
+   "threatened_targets": 9
   },
   "39-83-316": {
    "tier": "measured",
@@ -1394,11 +1394,11 @@
    "threatened_targets": 5
   },
   "39-84-305": {
-   "tier": "estimated",
-   "dunes": 59,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 60,
+   "vectors": 805,
    "targets": 36,
-   "threatened_targets": 2
+   "threatened_targets": 36
   },
   "39-84-306": {
    "tier": "estimated",
@@ -1443,11 +1443,11 @@
    "threatened_targets": 0
   },
   "39-84-312": {
-   "tier": "estimated",
-   "dunes": 12,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 9,
+   "vectors": 1308,
    "targets": 50,
-   "threatened_targets": 2
+   "threatened_targets": 19
   },
   "39-84-313": {
    "tier": "estimated",
@@ -1461,7 +1461,7 @@
    "dunes": 26,
    "vectors": 324,
    "targets": 3,
-   "threatened_targets": 1
+   "threatened_targets": 0
   },
   "39-84-315": {
    "tier": "estimated",
@@ -1520,11 +1520,11 @@
    "threatened_targets": 0
   },
   "39-85-306": {
-   "tier": "estimated",
-   "dunes": 45,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 46,
+   "vectors": 723,
    "targets": 49,
-   "threatened_targets": 3
+   "threatened_targets": 22
   },
   "39-85-307": {
    "tier": "regional",
@@ -1667,32 +1667,32 @@
    "threatened_targets": 1
   },
   "39-86-309": {
-   "tier": "estimated",
-   "dunes": 68,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 71,
+   "vectors": 558,
    "targets": 39,
-   "threatened_targets": 0
+   "threatened_targets": 18
   },
   "39-86-310": {
-   "tier": "estimated",
-   "dunes": 10,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 7,
+   "vectors": 547,
    "targets": 53,
-   "threatened_targets": 4
+   "threatened_targets": 39
   },
   "39-86-311": {
-   "tier": "estimated",
-   "dunes": 27,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 25,
+   "vectors": 403,
    "targets": 29,
-   "threatened_targets": 3
+   "threatened_targets": 14
   },
   "39-86-312": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 23,
-   "vectors": 324,
+   "vectors": 743,
    "targets": 50,
-   "threatened_targets": 8
+   "threatened_targets": 21
   },
   "39-86-313": {
    "tier": "regional",
@@ -1835,18 +1835,18 @@
    "threatened_targets": 4
   },
   "39-87-314": {
-   "tier": "estimated",
+   "tier": "regional",
    "dunes": 65,
-   "vectors": 324,
+   "vectors": 517,
    "targets": 34,
-   "threatened_targets": 0
+   "threatened_targets": 13
   },
   "39-87-315": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 19,
-   "vectors": 324,
+   "vectors": 670,
    "targets": 48,
-   "threatened_targets": 0
+   "threatened_targets": 6
   },
   "39-87-316": {
    "tier": "measured",
@@ -1863,9 +1863,9 @@
    "threatened_targets": 0
   },
   "39-87-320": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 0,
-   "vectors": 67,
+   "vectors": 0,
    "targets": 48,
    "threatened_targets": 0
   },
@@ -1884,11 +1884,11 @@
    "threatened_targets": 25
   },
   "39-88-303": {
-   "tier": "estimated",
-   "dunes": 68,
-   "vectors": 322,
+   "tier": "regional",
+   "dunes": 67,
+   "vectors": 1165,
    "targets": 48,
-   "threatened_targets": 7
+   "threatened_targets": 27
   },
   "39-88-304": {
    "tier": "regional",
@@ -1919,11 +1919,11 @@
    "threatened_targets": 0
   },
   "39-88-308": {
-   "tier": "estimated",
-   "dunes": 67,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 66,
+   "vectors": 570,
    "targets": 46,
-   "threatened_targets": 18
+   "threatened_targets": 29
   },
   "39-88-309": {
    "tier": "regional",
@@ -1940,18 +1940,18 @@
    "threatened_targets": 27
   },
   "39-88-311": {
-   "tier": "estimated",
-   "dunes": 21,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 19,
+   "vectors": 602,
    "targets": 43,
-   "threatened_targets": 2
+   "threatened_targets": 16
   },
   "39-88-312": {
-   "tier": "estimated",
-   "dunes": 19,
-   "vectors": 323,
+   "tier": "regional",
+   "dunes": 18,
+   "vectors": 1032,
    "targets": 43,
-   "threatened_targets": 2
+   "threatened_targets": 11
   },
   "39-88-313": {
    "tier": "estimated",
@@ -1996,11 +1996,11 @@
    "threatened_targets": 1
   },
   "39-89-302": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 32,
-   "vectors": 323,
+   "vectors": 1016,
    "targets": 36,
-   "threatened_targets": 0
+   "threatened_targets": 16
   },
   "39-89-303": {
    "tier": "measured",
@@ -2073,11 +2073,11 @@
    "threatened_targets": 26
   },
   "39-89-313": {
-   "tier": "estimated",
+   "tier": "regional",
    "dunes": 8,
-   "vectors": 324,
+   "vectors": 1279,
    "targets": 32,
-   "threatened_targets": 0
+   "threatened_targets": 7
   },
   "39-89-314": {
    "tier": "measured",
@@ -2238,7 +2238,7 @@
    "dunes": 12,
    "vectors": 99,
    "targets": 18,
-   "threatened_targets": 2
+   "threatened_targets": 3
   },
   "39-91-301": {
    "tier": "estimated",
@@ -2409,11 +2409,11 @@
    "threatened_targets": 0
   },
   "39-92-307": {
-   "tier": "estimated",
-   "dunes": 130,
-   "vectors": 323,
+   "tier": "regional",
+   "dunes": 93,
+   "vectors": 834,
    "targets": 41,
-   "threatened_targets": 6
+   "threatened_targets": 23
   },
   "39-92-308": {
    "tier": "estimated",
@@ -2451,11 +2451,11 @@
    "threatened_targets": 38
   },
   "39-92-313": {
-   "tier": "estimated",
-   "dunes": 12,
-   "vectors": 323,
+   "tier": "measured",
+   "dunes": 10,
+   "vectors": 497,
    "targets": 38,
-   "threatened_targets": 1
+   "threatened_targets": 7
   },
   "39-92-314": {
    "tier": "measured",
@@ -2710,11 +2710,11 @@
    "threatened_targets": 7
   },
   "39-94-312": {
-   "tier": "estimated",
-   "dunes": 13,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 11,
+   "vectors": 810,
    "targets": 49,
-   "threatened_targets": 4
+   "threatened_targets": 20
   },
   "39-94-313": {
    "tier": "regional",
@@ -2745,9 +2745,9 @@
    "threatened_targets": 0
   },
   "39-94-317": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 3,
    "targets": 55,
    "threatened_targets": 0
   },
@@ -2829,11 +2829,11 @@
    "threatened_targets": 0
   },
   "39-95-309": {
-   "tier": "estimated",
-   "dunes": 99,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 101,
+   "vectors": 987,
    "targets": 41,
-   "threatened_targets": 0
+   "threatened_targets": 34
   },
   "39-95-310": {
    "tier": "estimated",
@@ -2843,18 +2843,18 @@
    "threatened_targets": 0
   },
   "39-95-311": {
-   "tier": "estimated",
-   "dunes": 68,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 70,
+   "vectors": 955,
    "targets": 30,
-   "threatened_targets": 1
+   "threatened_targets": 26
   },
   "39-95-312": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 14,
-   "vectors": 324,
+   "vectors": 706,
    "targets": 56,
-   "threatened_targets": 0
+   "threatened_targets": 21
   },
   "39-95-313": {
    "tier": "estimated",
@@ -2864,11 +2864,11 @@
    "threatened_targets": 1
   },
   "39-95-314": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 46,
-   "vectors": 324,
+   "vectors": 889,
    "targets": 35,
-   "threatened_targets": 0
+   "threatened_targets": 10
   },
   "39-95-315": {
    "tier": "estimated",
@@ -2885,9 +2885,9 @@
    "threatened_targets": 0
   },
   "39-95-317": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 3,
-   "vectors": 0,
+   "vectors": 10,
    "targets": 46,
    "threatened_targets": 0
   },
@@ -2973,7 +2973,7 @@
    "dunes": 115,
    "vectors": 324,
    "targets": 23,
-   "threatened_targets": 2
+   "threatened_targets": 3
   },
   "40-23-311": {
    "tier": "estimated",
@@ -3013,7 +3013,7 @@
   "40-23-316": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 324,
+   "vectors": 0,
    "targets": 0,
    "threatened_targets": 0
   },
@@ -3067,25 +3067,25 @@
    "threatened_targets": 33
   },
   "40-24-305": {
-   "tier": "estimated",
-   "dunes": 14,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 40,
+   "vectors": 953,
    "targets": 32,
-   "threatened_targets": 0
+   "threatened_targets": 31
   },
   "40-24-306": {
-   "tier": "estimated",
-   "dunes": 44,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 41,
+   "vectors": 802,
    "targets": 46,
-   "threatened_targets": 10
+   "threatened_targets": 37
   },
   "40-24-307": {
-   "tier": "estimated",
-   "dunes": 49,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 36,
+   "vectors": 613,
    "targets": 34,
-   "threatened_targets": 2
+   "threatened_targets": 17
   },
   "40-24-308": {
    "tier": "estimated",
@@ -3116,11 +3116,11 @@
    "threatened_targets": 0
   },
   "40-24-312": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 9,
-   "vectors": 324,
+   "vectors": 843,
    "targets": 35,
-   "threatened_targets": 0
+   "threatened_targets": 18
   },
   "40-24-313": {
    "tier": "estimated",
@@ -3146,7 +3146,7 @@
   "40-24-316": {
    "tier": "estimated",
    "dunes": 6,
-   "vectors": 324,
+   "vectors": 0,
    "targets": 21,
    "threatened_targets": 0
   },
@@ -3361,18 +3361,18 @@
    "threatened_targets": 100
   },
   "40-26-303": {
-   "tier": "estimated",
-   "dunes": 103,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 98,
+   "vectors": 1094,
    "targets": 44,
-   "threatened_targets": 8
+   "threatened_targets": 40
   },
   "40-26-304": {
-   "tier": "estimated",
-   "dunes": 105,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 114,
+   "vectors": 986,
    "targets": 40,
-   "threatened_targets": 7
+   "threatened_targets": 38
   },
   "40-26-305": {
    "tier": "estimated",
@@ -3389,11 +3389,11 @@
    "threatened_targets": 28
   },
   "40-26-307": {
-   "tier": "estimated",
-   "dunes": 48,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 25,
+   "vectors": 498,
    "targets": 38,
-   "threatened_targets": 5
+   "threatened_targets": 18
   },
   "40-26-308": {
    "tier": "estimated",
@@ -3421,7 +3421,7 @@
    "dunes": 46,
    "vectors": 324,
    "targets": 5,
-   "threatened_targets": 1
+   "threatened_targets": 2
   },
   "40-26-312": {
    "tier": "estimated",
@@ -3431,11 +3431,11 @@
    "threatened_targets": 0
   },
   "40-26-313": {
-   "tier": "estimated",
-   "dunes": 10,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 11,
+   "vectors": 790,
    "targets": 45,
-   "threatened_targets": 2
+   "threatened_targets": 36
   },
   "40-26-314": {
    "tier": "estimated",
@@ -3456,7 +3456,7 @@
    "dunes": 118,
    "vectors": 324,
    "targets": 15,
-   "threatened_targets": 4
+   "threatened_targets": 3
   },
   "40-26-317": {
    "tier": "measured",
@@ -3473,16 +3473,16 @@
    "threatened_targets": 0
   },
   "40-26-319": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 0,
    "vectors": 0,
    "targets": 58,
    "threatened_targets": 0
   },
   "40-26-320": {
-   "tier": "estimated",
-   "dunes": 0,
-   "vectors": 0,
+   "tier": "regional",
+   "dunes": 1,
+   "vectors": 1,
    "targets": 46,
    "threatened_targets": 0
   },
@@ -3494,18 +3494,18 @@
    "threatened_targets": 3
   },
   "40-27-299": {
-   "tier": "estimated",
-   "dunes": 14,
-   "vectors": 169,
+   "tier": "measured",
+   "dunes": 13,
+   "vectors": 456,
    "targets": 39,
-   "threatened_targets": 7
+   "threatened_targets": 30
   },
   "40-27-300": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 26,
-   "vectors": 324,
+   "vectors": 971,
    "targets": 31,
-   "threatened_targets": 1
+   "threatened_targets": 25
   },
   "40-27-301": {
    "tier": "measured",
@@ -3519,7 +3519,7 @@
    "dunes": 119,
    "vectors": 324,
    "targets": 17,
-   "threatened_targets": 8
+   "threatened_targets": 7
   },
   "40-27-303": {
    "tier": "estimated",
@@ -3613,11 +3613,11 @@
    "threatened_targets": 0
   },
   "40-27-316": {
-   "tier": "estimated",
-   "dunes": 37,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 36,
+   "vectors": 637,
    "targets": 56,
-   "threatened_targets": 6
+   "threatened_targets": 26
   },
   "40-27-317": {
    "tier": "measured",
@@ -3662,11 +3662,11 @@
    "threatened_targets": 0
   },
   "40-28-299": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 8,
-   "vectors": 216,
+   "vectors": 508,
    "targets": 39,
-   "threatened_targets": 0
+   "threatened_targets": 27
   },
   "40-28-300": {
    "tier": "measured",
@@ -3676,11 +3676,11 @@
    "threatened_targets": 45
   },
   "40-28-301": {
-   "tier": "estimated",
+   "tier": "regional",
    "dunes": 34,
-   "vectors": 324,
+   "vectors": 1149,
    "targets": 28,
-   "threatened_targets": 7
+   "threatened_targets": 26
   },
   "40-28-302": {
    "tier": "estimated",
@@ -3711,11 +3711,11 @@
    "threatened_targets": 0
   },
   "40-28-306": {
-   "tier": "estimated",
-   "dunes": 38,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 31,
+   "vectors": 885,
    "targets": 34,
-   "threatened_targets": 8
+   "threatened_targets": 14
   },
   "40-28-307": {
    "tier": "estimated",
@@ -3760,11 +3760,11 @@
    "threatened_targets": 0
   },
   "40-28-313": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 16,
-   "vectors": 324,
+   "vectors": 885,
    "targets": 41,
-   "threatened_targets": 1
+   "threatened_targets": 25
   },
   "40-28-314": {
    "tier": "measured",
@@ -3837,18 +3837,18 @@
    "threatened_targets": 0
   },
   "40-29-299": {
-   "tier": "estimated",
+   "tier": "regional",
    "dunes": 16,
-   "vectors": 263,
+   "vectors": 601,
    "targets": 57,
-   "threatened_targets": 0
+   "threatened_targets": 39
   },
   "40-29-300": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 17,
-   "vectors": 324,
+   "vectors": 945,
    "targets": 47,
-   "threatened_targets": 0
+   "threatened_targets": 45
   },
   "40-29-301": {
    "tier": "estimated",
@@ -3886,11 +3886,11 @@
    "threatened_targets": 1
   },
   "40-29-306": {
-   "tier": "estimated",
-   "dunes": 47,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 49,
+   "vectors": 1014,
    "targets": 38,
-   "threatened_targets": 0
+   "threatened_targets": 22
   },
   "40-29-307": {
    "tier": "estimated",
@@ -3963,11 +3963,11 @@
    "threatened_targets": 0
   },
   "40-29-317": {
-   "tier": "estimated",
-   "dunes": 12,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 11,
+   "vectors": 880,
    "targets": 55,
-   "threatened_targets": 0
+   "threatened_targets": 8
   },
   "40-29-318": {
    "tier": "measured",
@@ -4026,11 +4026,11 @@
    "threatened_targets": 55
   },
   "40-30-300": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 6,
-   "vectors": 324,
+   "vectors": 1037,
    "targets": 46,
-   "threatened_targets": 0
+   "threatened_targets": 42
   },
   "40-30-301": {
    "tier": "estimated",
@@ -4107,7 +4107,7 @@
    "dunes": 35,
    "vectors": 324,
    "targets": 27,
-   "threatened_targets": 6
+   "threatened_targets": 7
   },
   "40-30-312": {
    "tier": "estimated",
@@ -4194,9 +4194,9 @@
    "threatened_targets": 0
   },
   "40-30-324": {
-   "tier": "estimated",
+   "tier": "regional",
    "dunes": 0,
-   "vectors": 0,
+   "vectors": 2,
    "targets": 38,
    "threatened_targets": 0
   },
@@ -4292,11 +4292,11 @@
    "threatened_targets": 0
   },
   "40-31-311": {
-   "tier": "estimated",
+   "tier": "regional",
    "dunes": 56,
-   "vectors": 324,
+   "vectors": 1122,
    "targets": 41,
-   "threatened_targets": 7
+   "threatened_targets": 38
   },
   "40-31-312": {
    "tier": "estimated",
@@ -4453,11 +4453,11 @@
    "threatened_targets": 2
   },
   "40-32-305": {
-   "tier": "estimated",
-   "dunes": 10,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 17,
+   "vectors": 1058,
    "targets": 32,
-   "threatened_targets": 0
+   "threatened_targets": 26
   },
   "40-32-306": {
    "tier": "estimated",
@@ -4488,25 +4488,25 @@
    "threatened_targets": 1
   },
   "40-32-310": {
-   "tier": "estimated",
-   "dunes": 61,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 63,
+   "vectors": 1078,
    "targets": 35,
-   "threatened_targets": 2
+   "threatened_targets": 30
   },
   "40-32-311": {
-   "tier": "estimated",
-   "dunes": 99,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 101,
+   "vectors": 1240,
    "targets": 48,
-   "threatened_targets": 8
+   "threatened_targets": 15
   },
   "40-32-312": {
-   "tier": "estimated",
-   "dunes": 57,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 59,
+   "vectors": 786,
    "targets": 53,
-   "threatened_targets": 4
+   "threatened_targets": 18
   },
   "40-32-313": {
    "tier": "estimated",
@@ -4516,18 +4516,18 @@
    "threatened_targets": 0
   },
   "40-32-314": {
-   "tier": "estimated",
-   "dunes": 25,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 26,
+   "vectors": 973,
    "targets": 35,
-   "threatened_targets": 0
+   "threatened_targets": 25
   },
   "40-32-315": {
-   "tier": "estimated",
-   "dunes": 12,
-   "vectors": 324,
+   "tier": "regional",
+   "dunes": 9,
+   "vectors": 927,
    "targets": 46,
-   "threatened_targets": 1
+   "threatened_targets": 28
   },
   "40-32-316": {
    "tier": "estimated",
@@ -4740,11 +4740,11 @@
    "threatened_targets": 0
   },
   "40-33-316": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 8,
-   "vectors": 324,
+   "vectors": 952,
    "targets": 48,
-   "threatened_targets": 0
+   "threatened_targets": 29
   },
   "40-33-317": {
    "tier": "measured",
@@ -5153,18 +5153,18 @@
    "threatened_targets": 0
   },
   "40-35-315": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 10,
-   "vectors": 324,
+   "vectors": 1022,
    "targets": 33,
-   "threatened_targets": 0
+   "threatened_targets": 16
   },
   "40-35-316": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 11,
-   "vectors": 324,
+   "vectors": 733,
    "targets": 44,
-   "threatened_targets": 1
+   "threatened_targets": 16
   },
   "40-35-317": {
    "tier": "measured",
@@ -5461,32 +5461,32 @@
    "threatened_targets": 24
   },
   "40-37-300": {
-   "tier": "estimated",
-   "dunes": 21,
-   "vectors": 264,
+   "tier": "measured",
+   "dunes": 20,
+   "vectors": 1403,
    "targets": 36,
-   "threatened_targets": 2
+   "threatened_targets": 13
   },
   "40-37-301": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 30,
-   "vectors": 254,
+   "vectors": 1487,
    "targets": 36,
-   "threatened_targets": 1
+   "threatened_targets": 21
   },
   "40-37-302": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 21,
-   "vectors": 247,
+   "vectors": 1264,
    "targets": 35,
-   "threatened_targets": 8
+   "threatened_targets": 19
   },
   "40-37-303": {
-   "tier": "estimated",
-   "dunes": 33,
-   "vectors": 276,
+   "tier": "measured",
+   "dunes": 32,
+   "vectors": 1359,
    "targets": 36,
-   "threatened_targets": 3
+   "threatened_targets": 15
   },
   "40-37-304": {
    "tier": "estimated",
@@ -5566,11 +5566,11 @@
    "threatened_targets": 0
   },
   "40-37-315": {
-   "tier": "estimated",
-   "dunes": 5,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 4,
+   "vectors": 636,
    "targets": 53,
-   "threatened_targets": 0
+   "threatened_targets": 1
   },
   "40-37-316": {
    "tier": "estimated",
@@ -5643,18 +5643,18 @@
    "threatened_targets": 16
   },
   "40-38-305": {
-   "tier": "estimated",
-   "dunes": 33,
-   "vectors": 227,
+   "tier": "measured",
+   "dunes": 32,
+   "vectors": 867,
    "targets": 32,
-   "threatened_targets": 2
+   "threatened_targets": 7
   },
   "40-38-306": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 67,
-   "vectors": 324,
+   "vectors": 397,
    "targets": 53,
-   "threatened_targets": 0
+   "threatened_targets": 9
   },
   "40-38-307": {
    "tier": "estimated",
@@ -5671,9 +5671,9 @@
    "threatened_targets": 0
   },
   "40-38-309": {
-   "tier": "estimated",
-   "dunes": 54,
-   "vectors": 324,
+   "tier": "measured",
+   "dunes": 50,
+   "vectors": 291,
    "targets": 54,
    "threatened_targets": 0
   },
@@ -5748,11 +5748,11 @@
    "threatened_targets": 4
   },
   "40-38-320": {
-   "tier": "estimated",
-   "dunes": 9,
-   "vectors": 323,
+   "tier": "measured",
+   "dunes": 7,
+   "vectors": 620,
    "targets": 43,
-   "threatened_targets": 0
+   "threatened_targets": 29
   },
   "40-38-321": {
    "tier": "measured",
@@ -5783,11 +5783,11 @@
    "threatened_targets": 0
   },
   "40-39-306": {
-   "tier": "estimated",
-   "dunes": 13,
-   "vectors": 87,
+   "tier": "measured",
+   "dunes": 12,
+   "vectors": 443,
    "targets": 37,
-   "threatened_targets": 1
+   "threatened_targets": 6
   },
   "40-39-307": {
    "tier": "measured",
@@ -5909,11 +5909,11 @@
    "threatened_targets": 33
   },
   "40-39-324": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 2,
-   "vectors": 120,
+   "vectors": 603,
    "targets": 52,
-   "threatened_targets": 0
+   "threatened_targets": 14
   },
   "40-40-308": {
    "tier": "measured",
@@ -6357,11 +6357,11 @@
    "threatened_targets": 124
   },
   "40-44-326": {
-   "tier": "estimated",
+   "tier": "measured",
    "dunes": 1,
-   "vectors": 40,
+   "vectors": 199,
    "targets": 33,
-   "threatened_targets": 0
+   "threatened_targets": 11
   },
   "40-45-316": {
    "tier": "measured",
